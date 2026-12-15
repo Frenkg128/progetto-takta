@@ -22,7 +22,7 @@ h1,h2,h3,h4,.o{font-family:Outfit,sans-serif}
 a{color:inherit}
 .bgfx{position:fixed;inset:0;z-index:-1;background:radial-gradient(1100px 700px at 85% 0%,rgba(142,143,232,.16),transparent 60%),radial-gradient(900px 700px at 0% 100%,rgba(249,160,63,.10),transparent 60%),var(--bg)}
 .bgfx:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:80px 80px;mask-image:linear-gradient(#000,transparent 85%)}
-.wrap{width:min(1280px,92vw);margin:0 auto}
+.wrap{width:min(1180px,92vw);margin:0 auto}
 
 /* sezioni chiare */
 section.lt{background:#F2F3F5;--bg2:#fff;--tx:#12121c;--mu:#555568;--ln:rgba(18,18,28,.13);color:var(--tx);position:relative}
@@ -48,7 +48,7 @@ nav ul a{text-decoration:none;transition:color .2s}nav ul a:hover,nav ul a.on{co
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media(max-height:700px){.scue{display:none}}
 /* sections */
-section{padding:96px 0 24px;position:relative}
+section{padding:120px 0 40px;position:relative}
 .eyebrow{font-size:14px;letter-spacing:2.2px;text-transform:uppercase;color:var(--mu);margin-bottom:18px;display:flex;align-items:center;gap:12px}.eyebrow:before{content:'';width:34px;height:2px;background:var(--g);border-radius:2px;flex:none}
 h2{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-1.6px;font-weight:700;margin-bottom:22px;max-width:18ch}
 .lead{font-size:clamp(18px,2vw,22px);color:var(--mu);max-width:62ch;font-weight:400}
@@ -60,19 +60,19 @@ h2{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-1.6px;font-
 @media(max-width:900px){.g3,.g4{grid-template-columns:1fr 1fr}}@media(max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr}}
 .rv{opacity:0;transform:translateY(40px)}
 /* hero */
-.hero{padding:118px 0 8px;display:block}
-
-.heroin{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,64px);align-items:center}
-.herovid{min-width:0;perspective:1200px}.herovid .vid{transition:transform .5s cubic-bezier(.2,.7,.2,1);will-change:transform}
-@media(max-width:1020px){.heroin{grid-template-columns:1fr}.hero{min-height:0;padding-top:150px}}
-.hero h1{font-size:clamp(48px,6.6vw,104px);line-height:1;letter-spacing:-.04em;font-weight:700;max-width:10.5ch;margin:18px 0 28px}.hero .lead,.hero .meta{max-width:560px}
-.hero .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}.hero .pill{padding:7px 13px;font-size:13.5px}
+.hero{padding:132px 0 64px;min-height:0;display:block}
+.hero h1{font-size:clamp(44px,6.4vw,92px);line-height:1;letter-spacing:-.04em;font-weight:700;max-width:10.5ch;margin:18px 0 28px}.hero .lead,.hero .meta{max-width:640px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
 .pill{font-size:14px;border:1px solid var(--ln);border-radius:99px;padding:8px 16px;color:var(--mu);background:rgba(255,255,255,.03)}
 .pill b{color:var(--tx);font-weight:500}
 .orb{position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
 .heroin{position:relative;z-index:2}
+.heroart{position:absolute;right:-2vw;top:-14px;width:38vw;max-width:560px;height:480px;perspective:900px;pointer-events:none}
+.heroart .pl{position:absolute;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.035);padding:16px 20px;font-family:Outfit;backdrop-filter:blur(6px)}
+.heroart .pl small{display:block;font-family:Inter;color:#2FE0C2;font-size:12.5px;letter-spacing:.04em;margin-bottom:5px}
+.heroart .pl b{font-size:21px;font-weight:500;color:#fff}
 @media(max-width:1700px){.scue{display:none}}
-
+@media(max-width:1250px){.heroart{display:none}.hero .lead,.hero .meta{max-width:none}}
 /* video */
 .vid{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--ln);background:#000;box-shadow:0 40px 120px -30px rgba(244,95,168,.35)}
 .vid video{display:block;width:100%;height:auto}
@@ -237,17 +237,23 @@ footer img{width:300px;margin-bottom:18px}
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap heroin">
- <div class="herotx">
-  <div class="eyebrow">Progetto R&amp;S in cooperazione</div>
-  <h1 class="rv">Ogni dato,<br><span class="gt">una volta.</span></h1>
-  <p class="lead rv"><b>Takta</b> prepara i contratti di locazione in italiano e tedesco, li controlla prima dell’attestazione e ricorda ogni scadenza.</p>
-  <div class="meta rv"><span class="pill"><b>Niederkofler</b> · capofila</span><span class="pill"><b>Arquin</b> · partner</span><span class="pill">Sviluppo <b>Neeedaverse</b></span></div>
- </div>
- <div class="herovid rv" id="video">
-  <div class="vid"><video controls playsinline preload="metadata" poster="assets/poster.jpg"><source src="assets/takta-presentazione.mp4" type="video/mp4"></video></div>
-  <div class="vbadge"><span>47 secondi: che cosa, come, quando, quanto.</span><span>Con audio</span></div>
+ <div class="eyebrow">Progetto R&amp;S in cooperazione</div>
+ <h1 class="rv">Ogni dato,<br><span class="gt">una volta.</span></h1>
+ <p class="lead rv"><b>Takta</b> prepara i contratti di locazione in italiano e tedesco, li controlla prima dell’attestazione e ricorda ogni scadenza.</p>
+ <div class="meta rv"><span class="pill"><b>Niederkofler</b> · capofila</span><span class="pill"><b>Arquin</b> · partner</span><span class="pill">Sviluppo <b>Neeedaverse</b></span></div>
+ <div class="heroart" aria-hidden="true" id="art">
+  <div class="pl" style="left:4%;top:8%;width:270px" data-d="1"><small>1 · Contratto</small><b>in italiano e tedesco</b></div>
+  <div class="pl" style="left:22%;top:30%;width:270px" data-d="1.6"><small>2 · Verifica</small><b>prima dell’attestazione</b></div>
+  <div class="pl" style="left:8%;top:52%;width:270px" data-d="1.2"><small>3 · Registrazione</small><b>F24 e IMI pronti</b></div>
+  <div class="pl" style="left:26%;top:74%;width:270px" data-d="2"><small>4 · Scadenze</small><b>sempre presidiate</b></div>
  </div>
 </div></header>
+
+<section id="video" style="padding-top:20px"><div class="wrap">
+ <div class="eyebrow">47 secondi per capire tutto</div>
+ <div class="vid rv"><video controls playsinline preload="metadata" poster="assets/poster.jpg"><source src="assets/takta-presentazione.mp4" type="video/mp4"></video></div>
+ <div class="vbadge"><span>Il progetto in un video: che cosa, come, quando, quanto.</span><span>Con audio</span></div>
+</div></section>
 
 <section id="sintesi"><div class="wrap">
  <div class="eyebrow">1 · In una pagina</div>
@@ -404,9 +410,7 @@ footer img{width:300px;margin-bottom:18px}
 <div id="dbar" role="status"><span>Scelte fatte <b><span id="dn">0</span>/8</b></span><button id="dcopy">Copia riepilogo</button></div>
 <div id="rec"><div><h3 class="o" style="font-size:24px">Riepilogo delle decisioni</h3><p style="color:var(--mu);font-size:15.5px;margin-top:6px">Il testo è selezionato: copialo e incollalo dove ti serve.</p><textarea id="rta" readonly></textarea><button id="rclose">Chiudi</button></div></div>
 
-<script src="assets/gsap.min.js">const hv=document.querySelector('.herovid .vid');
-if(hv&&matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const w=document.querySelector('.herovid');w.addEventListener('mousemove',e=>{const r=w.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;hv.style.transform=`rotateY(${x*7}deg) rotateX(${-y*5}deg)`;});w.addEventListener('mouseleave',()=>{hv.style.transform='';});}
-</script><script src="assets/ScrollTrigger.min.js"></script>
+<script src="assets/gsap.min.js"></script><script src="assets/ScrollTrigger.min.js"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const fmt=v=>{const p=v.toFixed(2).split('.');return p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.')+','+p[1]+' €';};
@@ -490,6 +494,9 @@ gsap.fromTo('.hero .rv',{opacity:0,y:50},{opacity:1,y:0,duration:1,stagger:.14,e
 $$('.fl').forEach(e=>gsap.to(e,{scaleX:1,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 92%'}}));
 $$('.pr .bd i').forEach(e=>gsap.to(e,{scaleX:1,duration:1,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 94%'}}));
 /* depth: hero panels follow the pointer */
+const art=$('#art');
+if(art&&matchMedia('(pointer:fine)').matches){addEventListener('mousemove',e=>{const x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);$$('#art .pl').forEach(p=>{const d=+p.dataset.d;gsap.to(p,{x:-x*30*d,y:-y*22*d,duration:.8,ease:'power2.out'});});});}
+gsap.to('#art .pl',{y:'+=14',duration:3,ease:'sine.inOut',yoyo:true,repeat:-1,stagger:.4});
 /* tilt on cards */
 if(matchMedia('(pointer:fine)').matches)$$('.card').forEach(c=>{c.addEventListener('mousemove',e=>{if(c.classList.contains('tw')||c.classList.contains('gantt'))return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${-y*3}deg) rotateY(${x*3}deg)`});c.addEventListener('mouseleave',()=>c.style.transform='');});
 /* extras */
