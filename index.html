@@ -523,7 +523,7 @@ gsap.to('#art .pl',{y:'+=14',duration:3,ease:'sine.inOut',yoyo:true,repeat:-1,st
 if(matchMedia('(pointer:fine)').matches)$$('.card').forEach(c=>{c.addEventListener('mousemove',e=>{if(c.classList.contains('tw')||c.classList.contains('gantt'))return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${-y*3}deg) rotateY(${x*3}deg)`});c.addEventListener('mouseleave',()=>c.style.transform='');});
 /* extras */
 ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{$('#sp').style.transform='scaleX('+s.progress+')';}});
-new IntersectionObserver(es=>es.forEach(e=>$('#dbar').classList.toggle('show',e.isIntersecting)),{rootMargin:'0px 0px -35% 0px'}).observe($('#decisioni'));addEventListener('load',()=>ScrollTrigger.refresh());
+new IntersectionObserver(es=>es.forEach(e=>$('#dbar').classList.toggle('show',e.isIntersecting)),{rootMargin:'-25% 0px -25% 0px'}).observe($('#decisioni'));addEventListener('load',()=>ScrollTrigger.refresh());
 $$('[data-c]').forEach(e=>{const v=+e.dataset.c,d=+e.dataset.d,o={x:0};e.textContent=d?'0,00':'0';ScrollTrigger.create({trigger:e,start:'top 92%',once:true,onEnter:()=>gsap.to(o,{x:v,duration:1.6,ease:'power2.out',onUpdate:()=>{const p=o.x.toFixed(d).split('.');e.textContent=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.')+(d?','+p[1]:'');}})});});
 $$('.gr').forEach(r=>{const w=WP.find(x=>x[0]==r.dataset.w);const f=on=>{r.classList.toggle('hl',on);if(on)$('#wpi').innerHTML=`<b>${WN[w[0]]}</b>${w[1]}`;};r.onmouseenter=()=>f(1);r.onfocus=()=>f(1);r.onclick=()=>f(1);r.tabIndex=0;});
 /* active nav */
