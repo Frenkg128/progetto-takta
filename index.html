@@ -268,22 +268,25 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="sintesi"><div class="wrap">
-  <h2 class="rv">Il progetto in sei numeri.</h2>
- <p class="lead rv">Cifre stimate, da confermare insieme.</p>
- <div class="grid g3" style="margin-top:44px">
+  <h2 class="rv">Una pratica: da 4–6 ore a circa 2.</h2>
+ <p class="lead rv">Quanto serve oggi per preparare e controllare un contratto, e quanto servirà con Takta.</p>
+ <div class="card rv cmpc">
+  <div class="cmp">
+   <div><div class="cl">Oggi, a mano</div><div class="cb">4–6 ore</div><div class="cbar"><i style="width:100%;background:rgba(255,255,255,.55)"></i></div></div>
+   <div><div class="cl">Con Takta</div><div class="cb gt">circa 2 ore</div><div class="cbar"><i style="width:40%;background:var(--g)"></i></div></div>
+  </div>
+  <p class="cn">Per ogni pratica di locazione. Il valore con Takta è l’obiettivo dello studio di fattibilità.</p>
+  <div class="chips"><span>Ogni dato una volta</span><span>Verifica prima dell’attestazione</span><span>Scadenze presidiate</span></div>
+ </div>
+ <h3 class="sub rv">Il progetto in sei numeri</h3>
+ <p class="cap rv" style="margin:6px 0 0">Cifre stimate, da confermare insieme.</p>
+ <div class="grid g3" style="margin-top:22px">
   <div class="card rv"><div class="num gt big2"><span data-c="537009.6" data-d="2">537.009,60</span> €</div><div class="cap">costo del progetto</div></div>
   <div class="card rv"><div class="num gt big2"><span data-c="322205.76" data-d="2">322.205,76</span> €</div><div class="cap">contributo della Provincia (60%)</div></div>
   <div class="card rv"><div class="num"><span data-c="22" data-d="0">22</span> <small>mesi</small></div><div class="cap">dal 1° febbraio 2027 al 30 novembre 2028</div></div>
   <div class="card rv"><div class="num"><span data-c="9" data-d="0">9</span> <small>pacchetti</small></div><div class="cap">di lavoro, dal coordinamento al pilota</div></div>
   <div class="card rv"><div class="num"><span data-c="7" data-d="0">7</span> <small>rilasci</small></div><div class="cap">uno ogni tre mesi, provati con pratiche vere</div></div>
   <div class="card rv"><div class="num"><span data-c="565" data-d="0">565</span> <small>giornate</small></div><div class="cap">delle vostre 10 persone in 22 mesi</div></div>
- </div>
- <div class="card rv" style="margin-top:18px;padding:40px">
-  <span class="tag">Una pratica</span>
-  <div class="ba"><div><div class="cap" style="margin:0 0 6px">oggi</div><div class="big">4–6 ore</div></div>
-   <svg width="64" height="24" viewBox="0 0 64 24"><defs><linearGradient id="ag"><stop offset="0" stop-color="#F9A03F"/><stop offset="1" stop-color="#8E8FE8"/></linearGradient></defs><path d="M2 12h56m-10-9l10 9-10 9" stroke="url(#ag)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-   <div><div class="cap" style="margin:0 0 6px">obiettivo dello studio di fattibilità</div><div class="big gt">circa 2 ore</div></div></div>
-  <div class="chips"><span>Ogni dato una volta</span><span>Verifica prima dell’attestazione</span><span>Scadenze presidiate</span></div>
  </div>
 </div></section>
 
@@ -492,6 +495,15 @@ ids.forEach(id=>ScrollTrigger.create({trigger:id,start:'top 50%',end:'bottom 50%
 </script>
 <style>
 .dm{display:none}
+.cmpc{padding:44px!important;margin-top:36px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.cl{font-size:20px;color:var(--mu);margin-bottom:6px}
+.cb{font-family:Outfit;font-weight:700;font-size:clamp(46px,7.4vw,96px);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.cbar{height:14px;border-radius:99px;background:rgba(255,255,255,.08);margin-top:22px;overflow:hidden}.cbar i{display:block;height:100%;border-radius:99px}
+.cn{margin-top:22px;font-size:16px;color:var(--mu)}
+.sub{font-size:30px;letter-spacing:-.5px;margin-top:64px}
+@media(max-width:760px){.cmpc{padding:24px 22px!important;margin-top:24px}.cmp{grid-template-columns:1fr;gap:26px}.cb{font-size:56px}.sub{font-size:24px;margin-top:44px}.cl{font-size:17px}}
+
 .mtm p{padding:14px 16px;border:1px solid var(--ln);border-radius:14px;color:var(--mu);font-size:15.5px;line-height:1.45}
 .mtm p b{display:block;color:var(--tx);font-family:Outfit;font-size:17px;margin-bottom:4px}
 .mtm p.hot{border-color:rgba(249,160,63,.55)}
