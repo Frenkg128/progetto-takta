@@ -29,7 +29,7 @@ section.lt{background:#F2F3F5;--bg2:#fff;--tx:#12121c;--mu:#555568;--ln:rgba(18,
 section.lt .card{background:#fff;box-shadow:0 10px 30px -18px rgba(18,18,28,.25)}
 section.lt .pill,section.lt .tabs,section.lt .gr:hover,section.lt .gr.hl{background:rgba(18,18,28,.04)}
 section.lt h2,section.lt h3,section.lt h4,section.lt b,section.lt strong{color:var(--tx)}
-section.lt .gt{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+section.lt .gt{background:linear-gradient(90deg,#D96A00,#C42B7F 55%,#5B5CCB);-webkit-background-clip:text;background-clip:text;color:transparent}
 section.lt .eyebrow:before{background:linear-gradient(90deg,#14b8a0,#2FE0C2)}
 
 .navpdf{font-size:14.5px;font-weight:500;text-decoration:none;color:#0A0A12;background:#2FE0C2;border-radius:99px;padding:8px 18px;white-space:nowrap;transition:transform .2s,box-shadow .2s}.navpdf:hover{transform:translateY(-1px);box-shadow:0 8px 24px -8px rgba(47,224,194,.6)}
@@ -44,6 +44,8 @@ section.lt .eyebrow:before{background:linear-gradient(90deg,#14b8a0,#2FE0C2)}
 .rdh{font-size:20px!important;margin-bottom:10px!important}.rdh .gt{font-size:1.2em}
 #rdet .rd{grid-template-columns:1fr 1fr!important}#rdet .rd p{font-size:20px}@media(max-width:700px){#rdet .rd{grid-template-columns:1fr!important}}
 .big2{white-space:nowrap;font-size:clamp(24px,2.5vw,38px)!important}
+nav ul a{display:block;padding:14px 2px}
+@media(max-width:760px){.gantt{overflow-x:auto}.gantt .gm{min-width:640px}.gantt::after{content:"scorri →";display:block;font-size:12.5px;color:var(--mu);margin-top:8px;text-align:right}}
 /* nav */
 #sp{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:var(--g);z-index:60}
 nav{position:fixed;top:0;left:0;right:0;z-index:30;backdrop-filter:blur(14px);background:rgba(10,10,18,.72);border-bottom:1px solid var(--ln)}
@@ -268,7 +270,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="sintesi"><div class="wrap">
- <div class="eyebrow">1 · In una pagina</div>
+ <div class="eyebrow">In una pagina</div>
  <h2 class="rv">Il progetto in <span class="gt">sei numeri.</span></h2>
  <p class="lead rv">Cifre stimate, da confermare insieme.</p>
  <div class="grid g3" style="margin-top:44px">
@@ -289,7 +291,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="percorso"><div class="wrap">
- <div class="eyebrow">2 · Il percorso</div>
+ <div class="eyebrow">Il percorso</div>
  <h2 class="rv">Nel 2027 la pratica. <span class="gt">Nel 2028 il portale.</span></h2>
  <p class="lead rv">Sette rilasci, uno ogni tre mesi. Tocca un punto.</p>
  <div class="card rv" style="margin-top:40px;padding:34px 34px 30px">
@@ -302,17 +304,17 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="pacchetti" class="lt"><div class="wrap">
- <div class="eyebrow">3 · Che cosa si costruisce</div>
+ <div class="eyebrow">Che cosa si costruisce</div>
  <h2 class="rv">Nove pacchetti, <span class="gt">una guida ciascuno.</span></h2>
- <p class="lead rv">Passa sopra una riga per vedere che cosa costruisce.</p>
+ <p class="lead rv">Tocca una riga per vedere che cosa costruisce.</p>
  <div class="card gantt rv" style="margin-top:40px;padding:26px 28px"><div class="gm">
   <div class="gh"><span>Pacchetto</span><div class="gy"><span>2027 (feb–dic)</span><span>2028 (gen–nov)</span></div><span style="text-align:right">guida</span></div>
   <div id="gr"></div></div></div>
- <div class="wpinfo rv" id="wpi">Passa sopra una riga del calendario.</div>
+ <div class="wpinfo rv" id="wpi">Tocca una riga del calendario.</div>
 </div></section>
 
 <section id="persone"><div class="wrap">
- <div class="eyebrow">4 · Le vostre persone</div>
+ <div class="eyebrow">Le vostre persone</div>
  <h2 class="rv">Chi fa cosa, <span class="gt">in giornate.</span></h2>
  <p class="lead rv">Le ore valgono solo se scritte dal primo giorno e firmate ogni mese.</p>
  <div class="grid g2" style="margin-top:44px">
@@ -322,7 +324,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="costi"><div class="wrap">
- <div class="eyebrow">5 · Quanto costa e quanto rientra</div>
+ <div class="eyebrow">Quanto costa e quanto rientra</div>
  <h2 class="rv">Il costo vero: <span class="gt">circa 24.700 € di cassa.</span></h2>
  <p class="lead rv">Il contributo copre anche il personale: per questo il costo di cassa è basso.</p>
  <div class="tabs rv" id="tabs"><button data-k="n" class="on">Immobilien Niederkofler</button><button data-k="a">Arquin Real Estate</button><button data-k="t">Totale</button></div>
@@ -330,7 +332,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="liquidita" class="lt"><div class="wrap">
- <div class="eyebrow">6 · Quando si paga, quando arriva il contributo</div>
+ <div class="eyebrow">Quando si paga, quando arriva il contributo</div>
  <h2 class="rv">Si paga prima, <span class="gt">il contributo arriva dopo.</span></h2>
  <p class="lead rv">Fatture mensili a 30 giorni. Il contributo arriva una volta l’anno, dopo il rendiconto.</p>
  <div class="grid g3" style="margin-top:44px">
@@ -353,7 +355,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="rischi"><div class="wrap">
- <div class="eyebrow">8 · I rischi da conoscere</div>
+ <div class="eyebrow">I rischi da conoscere</div>
  <h2 class="rv">Che cosa può <span class="gt">andare storto.</span></h2>
  <p class="lead rv">Tocca un rischio per vedere come lo evitiamo.</p>
  <div class="risks rv" id="rkb"></div>
@@ -361,7 +363,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="domanda" class="lt"><div class="wrap">
- <div class="eyebrow">9 · Che cosa serve da voi per la domanda</div>
+ <div class="eyebrow">Che cosa serve da voi per la domanda</div>
  <h2 class="rv">Da voi, <span class="gt">al più presto.</span></h2>
  <p class="lead rv">Incontro con il consulente il 17/12/2026. Spunta ciò che è pronto.</p>
  <div class="grid g2" style="margin-top:40px">
@@ -382,7 +384,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="decisioni"><div class="wrap">
- <div class="eyebrow">10 · Le decisioni da prendere all’incontro</div>
+ <div class="eyebrow">Le decisioni da prendere all’incontro</div>
  <h2 class="rv">Otto scelte, <span class="gt">poi si parte.</span></h2>
  <p class="lead rv">Una scelta per riga. In basso si forma il riepilogo da copiare.</p>
  <div style="margin-top:34px" id="dc"></div>
