@@ -31,6 +31,19 @@ section.lt .pill,section.lt .tabs,section.lt .gr:hover,section.lt .gr.hl{backgro
 section.lt h2,section.lt h3,section.lt h4,section.lt b,section.lt strong{color:var(--tx)}
 section.lt .gt{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
 section.lt .eyebrow:before{background:linear-gradient(90deg,#14b8a0,#2FE0C2)}
+
+.navpdf{font-size:14.5px;font-weight:500;text-decoration:none;color:#0A0A12;background:#2FE0C2;border-radius:99px;padding:8px 18px;white-space:nowrap;transition:transform .2s,box-shadow .2s}.navpdf:hover{transform:translateY(-1px);box-shadow:0 8px 24px -8px rgba(47,224,194,.6)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.chips span{font-size:16px;border:1px solid var(--ln);border-radius:99px;padding:9px 18px;background:rgba(255,255,255,.04)}
+.wpinfo{margin-top:16px;padding:18px 24px;border-radius:16px;background:#fff;border:1px solid var(--ln);font-size:17px;color:var(--mu);min-height:62px;display:flex;align-items:center}.wpinfo b{color:var(--tx);font-family:Outfit;margin-right:10px}
+.risks{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.risks button{font:500 16px Inter;color:var(--tx);background:rgba(255,255,255,.05);border:1px solid var(--ln);border-radius:99px;padding:11px 20px;cursor:pointer;transition:.2s}.risks button:hover{border-color:#2FE0C2}.risks button[aria-pressed=true]{background:#2FE0C2;color:#0A0A12;border-color:#2FE0C2}
+#rkd .a{display:grid;grid-template-columns:1fr 1fr;gap:28px}#rkd small{display:block;font-size:13px;color:var(--mu);margin-bottom:6px;letter-spacing:.3px}#rkd p{font-size:19px}#rkd h3{font-size:26px;margin-bottom:18px}@media(max-width:700px){#rkd .a{grid-template-columns:1fr}}
+.cs .num{font-size:clamp(30px,3.4vw,46px)}
+.doc{display:block;text-decoration:none;color:var(--tx);transition:transform .25s,box-shadow .25s}.doc:hover{transform:translateY(-4px);box-shadow:0 22px 50px -26px rgba(18,18,28,.45)}.doc h3{font-size:28px;margin:6px 0 10px}.doc p{font-size:17px;margin-bottom:22px}.dl{display:inline-block;font-weight:500;font-size:15.5px;background:#0A0A12;color:#fff;border-radius:99px;padding:10px 20px}
+@media(max-width:1020px){.navpdf{display:none}}
+.rbig{font-family:Outfit;font-weight:700;font-size:clamp(32px,4vw,54px);letter-spacing:-.03em;line-height:1.05;margin:0 0 22px}
+.rdh{font-size:20px!important;margin-bottom:10px!important}.rdh .gt{font-size:1.2em}
+#rdet .rd{grid-template-columns:1fr 1fr!important}#rdet .rd p{font-size:20px}@media(max-width:700px){#rdet .rd{grid-template-columns:1fr!important}}
+.big2{white-space:nowrap;font-size:clamp(24px,2.5vw,38px)!important}
 /* nav */
 #sp{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:var(--g);z-index:60}
 nav{position:fixed;top:0;left:0;right:0;z-index:30;backdrop-filter:blur(14px);background:rgba(10,10,18,.72);border-bottom:1px solid var(--ln)}
@@ -129,9 +142,9 @@ h2{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-1.6px;font-
 /* gantt */
 .gantt{margin-top:34px;overflow-x:auto}
 .gm{min-width:860px}
-.gh{display:grid;grid-template-columns:76px 1fr 130px;gap:14px;font-size:13.5px;color:var(--mu);margin-bottom:8px;letter-spacing:.4px}
+.gh{display:grid;grid-template-columns:150px 1fr 110px;gap:14px;font-size:13.5px;color:var(--mu);margin-bottom:8px;letter-spacing:.4px}
 .gy{display:grid;grid-template-columns:11fr 11fr;text-align:left;font-family:Outfit;font-weight:700;font-size:15px;color:var(--tx)}
-.gr{display:grid;grid-template-columns:76px 1fr 130px;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--ln)}
+.gr{display:grid;grid-template-columns:150px 1fr 110px;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--ln)}
 .gr .w{font-family:Outfit;font-weight:700;font-size:17px}
 .gr .tr{position:relative;height:34px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px calc(100%/22));border-radius:6px}
 .gr .fl{position:absolute;top:2px;bottom:2px;border-radius:8px;display:flex;align-items:center;padding:0 12px;font-size:13.5px;color:#10101a;font-weight:500;white-space:nowrap;overflow:hidden;transform-origin:left;transform:scaleX(0)}
@@ -232,7 +245,7 @@ footer img{width:300px;margin-bottom:18px}
 <div id="sp"></div>
 <nav><div class="wrap">
  <a class="wm" href="#top" aria-label="Takta">Takta</a>
- <ul id="menu"><li><a href="#sintesi">In una pagina</a></li><li><a href="#percorso">Percorso</a></li><li><a href="#pacchetti">Pacchetti</a></li><li><a href="#persone">Persone</a></li><li><a href="#costi">Costi</a></li><li><a href="#liquidita">Pagamenti</a></li><li><a href="#rischi">Rischi</a></li><li><a href="#decisioni">Decisioni</a></li></ul>
+ <ul id="menu"><li><a href="#sintesi">Numeri</a></li><li><a href="#percorso">Percorso</a></li><li><a href="#pacchetti">Pacchetti</a></li><li><a href="#costi">Costi</a></li><li><a href="#rischi">Rischi</a></li><li><a href="#decisioni">Decisioni</a></li></ul><a class="navpdf" href="#documenti">Scarica i PDF</a>
  
 </div></nav>
 
@@ -258,39 +271,28 @@ footer img{width:300px;margin-bottom:18px}
 <section id="sintesi"><div class="wrap">
  <div class="eyebrow">1 · In una pagina</div>
  <h2 class="rv">Il progetto in <span class="gt">sei numeri.</span></h2>
- <p class="lead rv">Tutte le cifre sono stime da confermare insieme; i dettagli sono nella relazione tecnica e nel piano dei costi.</p>
+ <p class="lead rv">Cifre stimate, da confermare insieme.</p>
  <div class="grid g3" style="margin-top:44px">
-  <div class="card rv"><div class="num gt"><span data-c="537009.6" data-d="2">537.009,60</span> €</div><div class="cap">costo del progetto</div></div>
-  <div class="card rv"><div class="num gt"><span data-c="322205.76" data-d="2">322.205,76</span> €</div><div class="cap">contributo della Provincia (60%)</div></div>
+  <div class="card rv"><div class="num gt big2"><span data-c="537009.6" data-d="2">537.009,60</span> €</div><div class="cap">costo del progetto</div></div>
+  <div class="card rv"><div class="num gt big2"><span data-c="322205.76" data-d="2">322.205,76</span> €</div><div class="cap">contributo della Provincia (60%)</div></div>
   <div class="card rv"><div class="num"><span data-c="22" data-d="0">22</span> <small>mesi</small></div><div class="cap">dal 1° febbraio 2027 al 30 novembre 2028</div></div>
   <div class="card rv"><div class="num"><span data-c="9" data-d="0">9</span> <small>pacchetti</small></div><div class="cap">di lavoro, dal coordinamento al pilota</div></div>
   <div class="card rv"><div class="num"><span data-c="7" data-d="0">7</span> <small>rilasci</small></div><div class="cap">uno ogni tre mesi, provati con pratiche vere</div></div>
   <div class="card rv"><div class="num"><span data-c="565" data-d="0">565</span> <small>giornate</small></div><div class="cap">delle vostre 10 persone in 22 mesi</div></div>
  </div>
- <div class="grid g2" style="margin-top:18px">
-  <div class="card rv"><span class="tag">Che cosa</span><h3>Le regole diventano dati</h3><p>Una piattaforma bilingue: dagli accordi territoriali il sistema compone il contratto, lo <b>verifica in anticipo per l’attestazione</b> (testo parola per parola, canone, immobile e superfici), lo porta al responsabile della zona giusta, prepara la registrazione all’Agenzia delle Entrate e presidia le scadenze. Ci si arriva anche dal sito: proprietari e inquilini hanno un accesso loro.</p></div>
-  <div class="card rv"><span class="tag">Perché è ricerca</span><h3>Nessuno strumento lo fa oggi</h3><p>Nessuno strumento verifica un contratto contro la <b>versione giusta dell’accordo</b>, parola per parola e in due lingue. Quanto sia affidabile si scopre solo misurandolo su casi veri: per questo è sviluppo sperimentale.</p></div>
-  <div class="card rv"><span class="tag">Chi</span><h3>Due agenzie, un fornitore</h3><p><b>Immobilien Niederkofler</b> (capofila) e <b>Arquin Real Estate</b> (partner), in cooperazione effettiva, con dieci persone delle agenzie. <b>Neeedaverse S.r.l.</b> come fornitore dello sviluppo; un avvocato e un test di sicurezza indipendente.</p></div>
-  <div class="card rv"><span class="tag">Che cosa ottenete</span><h3>Meno tempo, meno errori</h3><p>Meno tempo per pratica, nessun dato ribattuto, scadenze presidiate, il controllo per l’attestazione più rapido e sicuro, un servizio nuovo per i clienti. Il progetto prosegue lo studio di fattibilità di Immobilien Niederkofler, che ha già dato il «GO».</p></div>
- </div>
-
  <div class="card rv" style="margin-top:18px;padding:40px">
-  <span class="tag">Che cosa cambia in una pratica</span>
+  <span class="tag">Una pratica</span>
   <div class="ba"><div><div class="cap" style="margin:0 0 6px">oggi</div><div class="big">4–6 ore</div></div>
    <svg width="64" height="24" viewBox="0 0 64 24"><defs><linearGradient id="ag"><stop offset="0" stop-color="#F9A03F"/><stop offset="1" stop-color="#8E8FE8"/></linearGradient></defs><path d="M2 12h56m-10-9l10 9-10 9" stroke="url(#ag)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
    <div><div class="cap" style="margin:0 0 6px">obiettivo dello studio di fattibilità</div><div class="big gt">circa 2 ore</div></div></div>
-  <div class="grid g3" style="margin-top:34px">
-   <div><h3 class="o" style="font-size:20px">Ogni dato, una volta</h3><p style="color:var(--mu);font-size:15.5px">Nessun dato ribattuto da una scheda all’altra.</p></div>
-   <div><h3 class="o" style="font-size:20px">Verifica prima dell’attestazione</h3><p style="color:var(--mu);font-size:15.5px">Il controllo si fa prima, non dopo.</p></div>
-   <div><h3 class="o" style="font-size:20px">Scadenze presidiate</h3><p style="color:var(--mu);font-size:15.5px">Obiettivo: presidio al 100% per agenzia, proprietario e inquilino.</p></div>
-  </div>
+  <div class="chips"><span>Ogni dato una volta</span><span>Verifica prima dell’attestazione</span><span>Scadenze presidiate</span></div>
  </div>
 </div></section>
 
 <section id="percorso"><div class="wrap">
  <div class="eyebrow">2 · Il percorso</div>
  <h2 class="rv">Nel 2027 la pratica. <span class="gt">Nel 2028 il portale.</span></h2>
- <p class="lead rv">Sette rilasci, uno ogni tre mesi. Ognuno si usa nelle due agenzie con le pratiche e i clienti veri e si misura prima del successivo. Ogni punto che lampeggia è un rilascio da aprire: vedi che cosa usate, chi lo usa e che cosa si misura.</p>
+ <p class="lead rv">Sette rilasci, uno ogni tre mesi. Tocca un punto.</p>
  <div class="card rv" style="margin-top:40px;padding:34px 34px 30px">
   <div class="bar"><div class="t" style="left:0;width:calc(50% - 4px);background:linear-gradient(90deg,#F9A03F,#F45FA8)"></div><div class="t" style="left:calc(50% + 4px);width:calc(50% - 4px);background:linear-gradient(90deg,#F45FA8,#8E8FE8)"></div>
    <div class="y" style="left:0">2027<small>tutta la pratica dell’agenzia</small></div><div class="y" style="left:calc(50% + 4px)">2028<small>portale per proprietari e inquilini</small></div></div>
@@ -298,114 +300,107 @@ footer img{width:300px;margin-bottom:18px}
   <div class="dots" id="dots"></div>
   <div id="rdet" style="margin-top:24px;border-top:1px solid var(--ln);padding-top:26px"></div>
  </div>
- <div class="note rv">Le date sono obiettivi di lavoro; condizioni e prezzi di vendita si decidono insieme, rilascio per rilascio. Prima di iniziare a usare un rilascio si annota il valore di partenza, per poter dire quanto è migliorato.</div>
- <h3 class="o rv" style="margin-top:56px;font-size:22px">Restano fuori (non sono ricerca o non sono ammessi)</h3>
- <div class="out-l rv"><span>pagamenti online</span><span>abbonamenti e fatturazione</span><span>app da installare</span><span>WhatsApp</span><span>firma digitale del contratto</span><span>CRM</span><span>marketing</span><span>lavoro dell’APE come organizzazione (soci, quote, tariffe, sito)</span></div>
- <p class="hn">Le ore spese per rilasciare attestazioni non entrano mai nel progetto.</p>
 </div></section>
 
 <section id="pacchetti" class="lt"><div class="wrap">
  <div class="eyebrow">3 · Che cosa si costruisce</div>
- <h2 class="rv">Nove pacchetti, <span class="gt">ciascuno con una guida.</span></h2>
- <p class="lead rv">Ogni pacchetto ha un’agenzia che lo guida e un periodo preciso. Il calendario della variante B porta entro febbraio 2028 tutto il lavoro dell’agenzia; poi il portale e il pilota con i clienti.</p>
+ <h2 class="rv">Nove pacchetti, <span class="gt">una guida ciascuno.</span></h2>
+ <p class="lead rv">Passa sopra una riga per vedere che cosa costruisce.</p>
  <div class="card gantt rv" style="margin-top:40px;padding:26px 28px"><div class="gm">
-  <div class="gh"><span></span><div class="gy"><span>2027 (feb–dic)</span><span>2028 (gen–nov)</span></div><span style="text-align:right">guida</span></div>
+  <div class="gh"><span>Pacchetto</span><div class="gy"><span>2027 (feb–dic)</span><span>2028 (gen–nov)</span></div><span style="text-align:right">guida</span></div>
   <div id="gr"></div></div></div>
- <div class="card rv" style="margin-top:18px"><div class="wp-d" id="wpd"></div></div>
+ <div class="wpinfo rv" id="wpi">Passa sopra una riga del calendario.</div>
 </div></section>
 
 <section id="persone"><div class="wrap">
  <div class="eyebrow">4 · Le vostre persone</div>
- <h2 class="rv">Chi fa cosa, <span class="gt">giornata per giornata.</span></h2>
- <p class="lead rv">Il vero impegno è il tempo delle vostre persone. Ognuna ha una scheda con le giornate per pacchetto e le regole del foglio ore: le ore si scrivono dal primo giorno e si firmano ogni mese; <b>senza foglio ore non valgono.</b></p>
+ <h2 class="rv">Chi fa cosa, <span class="gt">in giornate.</span></h2>
+ <p class="lead rv">Le ore valgono solo se scritte dal primo giorno e firmate ogni mese.</p>
  <div class="grid g2" style="margin-top:44px">
-  <div class="card rv"><span class="tag">Immobilien Niederkofler · capofila</span><div class="num">268 <small>giornate</small></div><div class="cap">circa 2 giornate al mese a persona</div><div class="pp" id="ppn" style="margin-top:26px"></div></div>
-  <div class="card rv"><span class="tag">Arquin Real Estate · partner</span><div class="num">297 <small>giornate</small></div><div class="cap">circa 4 giornate al mese per Laura, Cristina e Denise</div><div class="pp" id="ppa" style="margin-top:26px"></div></div>
+  <div class="card rv"><span class="tag">Immobilien Niederkofler · capofila</span><div class="num">268 <small>giornate</small></div><div class="cap">circa 2 giornate al mese a persona</div></div>
+  <div class="card rv"><span class="tag">Arquin Real Estate · partner</span><div class="num">297 <small>giornate</small></div><div class="cap">circa 4 giornate al mese per Laura, Cristina e Denise</div></div>
  </div>
 </div></section>
 
 <section id="costi"><div class="wrap">
  <div class="eyebrow">5 · Quanto costa e quanto rientra</div>
  <h2 class="rv">Il costo vero: <span class="gt">circa 24.700 € di cassa.</span></h2>
- <p class="lead rv">Il personale non è un’uscita in più (sono stipendi che pagate già), ma il contributo copre anche quello: per questo il costo netto di cassa è basso. Scegli un’agenzia per vedere i suoi numeri.</p>
+ <p class="lead rv">Il contributo copre anche il personale: per questo il costo di cassa è basso.</p>
  <div class="tabs rv" id="tabs"><button data-k="n" class="on">Immobilien Niederkofler</button><button data-k="a">Arquin Real Estate</button><button data-k="t">Totale</button></div>
- <div class="card tw rv" style="padding:14px 26px 22px"><table id="ct"></table></div>
- <div class="note rv"><b>Il riequilibrio dello studio di fattibilità.</b> Lo studio lo ha pagato tutto Immobilien Niederkofler, ma il progetto è nato insieme. Per riequilibrare, nel R&amp;S Arquin paga a Neeedaverse <b>54 giornate in più (38.880 €)</b>: sommando studio e R&amp;S, ciascuna agenzia paga ai fornitori circa 176.500 €. Per restare dentro le regole (costi esterni sotto il 70%), Arquin mette anche <b>86 giornate in più</b> delle sue persone. Va confermato da Philipp all’incontro. Se Arquin non può fare quelle giornate, l’alternativa è lasciare la divisione come prima e scrivere il riequilibrio nell’accordo integrativo fra le due agenzie.</div>
+ <div class="grid g3 rv" id="ct" style="margin-top:6px"></div>
 </div></section>
 
 <section id="liquidita" class="lt"><div class="wrap">
  <div class="eyebrow">6 · Quando si paga, quando arriva il contributo</div>
  <h2 class="rv">Si paga prima, <span class="gt">il contributo arriva dopo.</span></h2>
- <p class="lead rv">Neeedaverse fattura ogni mese, a lavoro fatto, a ciascuna agenzia la sua quota: nessun anticipo, pagamento a 30 giorni. Ogni spesa va pagata prima di essere rendicontata e le fatture riportano il CUP del progetto. Il contributo arriva <b>una volta l’anno</b>, dopo il rendiconto. I tempi della Provincia non sono pubblicati.</p>
+ <p class="lead rv">Fatture mensili a 30 giorni. Il contributo arriva una volta l’anno, dopo il rendiconto.</p>
  <div class="grid g3" style="margin-top:44px">
-  <div class="card rv"><span class="tag">Rata media mensile (IVA esclusa)</span><div class="num">≈ 6.250 €</div><div class="cap">Niederkofler</div><div class="num" style="margin-top:16px">≈ 8.020 €</div><div class="cap">Arquin · più alta tra maggio 2027 e febbraio 2028 (punta ad agosto 2027)</div></div>
-  <div class="card rv"><span class="tag">Contributo per il 2027 · stimato luglio 2028</span><div class="num gt">≈ 207.150 €</div><div class="cap">Niederkofler 93.640 € · Arquin 113.500 €</div></div>
-  <div class="card rv"><span class="tag">Contributo per il 2028 · stimato luglio 2029</span><div class="num gt">≈ 115.060 €</div><div class="cap">il saldo del contributo, dopo il rendiconto finale</div></div>
+  <div class="card rv"><span class="tag">Rata mensile media</span><div class="num">≈ 6.250 €</div><div class="cap">Niederkofler</div><div class="num" style="margin-top:14px">≈ 8.020 €</div><div class="cap">Arquin</div></div>
+  <div class="card rv"><span class="tag">Contributo 2027 · luglio 2028</span><div class="num gt">≈ 207.150 €</div><div class="cap">Niederkofler 93.640 € · Arquin 113.500 €</div></div>
+  <div class="card rv"><span class="tag">Contributo 2028 · luglio 2029</span><div class="num gt">≈ 115.060 €</div><div class="cap">saldo, dopo il rendiconto finale</div></div>
  </div>
  <div class="card rv" style="margin-top:18px;padding:34px 34px 30px">
-  <span class="tag">Con la variante B, i costi per anno</span>
-  <div class="split"><div style="background:linear-gradient(90deg,#F9A03F,#F45FA8);color:#10101a"><b>345.240 €</b>2027 · circa due terzi</div><div style="background:linear-gradient(90deg,#F45FA8,#8E8FE8);color:#10101a"><b>191.770 €</b>2028 · un terzo</div></div>
+  <span class="tag">Il momento più pesante</span>
   <div class="mt" id="mt">
    <div class="axis"></div>
-   <div class="ev" style="left:8%"><i></i><b>Feb 2027</b><span>parte il progetto; le fatture mensili si pagano a 30 giorni</span></div>
-   <div class="ev" style="left:36%"><i style="background:var(--o)"></i><b>Giu 2028</b><span>momento più pesante: ≈ 133.000 € (Niederkofler) e ≈ 166.600 € (Arquin) pagati e non ancora recuperati</span></div>
-   <div class="ev" style="left:64%"><i style="background:var(--p)"></i><b>Lug 2028</b><span>arriva il contributo 2027 (≈ 207.150 €)</span></div>
-   <div class="ev" style="left:90%"><i style="background:var(--v)"></i><b>Lug 2029</b><span>arriva il contributo 2028 (≈ 115.060 €)</span></div>
-   <div class="yrs"><span>2027</span><span>2028</span><span>2029</span></div><div class="mtx" style="min-height:120px"></div>
+   <div class="ev" style="left:8%"><i></i><b>Feb 2027</b><span>parte il progetto</span></div>
+   <div class="ev" style="left:36%"><i style="background:var(--o)"></i><b>Giu 2028</b><span>≈ 133.000 € · ≈ 166.600 € da anticipare</span></div>
+   <div class="ev" style="left:64%"><i style="background:var(--p)"></i><b>Lug 2028</b><span>arriva il contributo 2027</span></div>
+   <div class="ev" style="left:90%"><i style="background:var(--v)"></i><b>Lug 2029</b><span>arriva il saldo 2028</span></div>
+   <div class="yrs"><span>2027</span><span>2028</span><span>2029</span></div><div class="mtx" style="min-height:40px"></div>
   </div>
-  <div class="mtm grid" style="display:none">
-   <p><b>Feb 2027</b> · parte il progetto.</p><p><b>Giu 2028</b> · momento più pesante: ≈ 133.000 € (Niederkofler) e ≈ 166.600 € (Arquin) pagati e non ancora recuperati.</p><p><b>Lug 2028</b> · arriva il contributo 2027.</p><p><b>Lug 2029</b> · arriva il contributo 2028.</p>
-  </div>
- </div>
- <div class="note rv"><b>Da prevedere nella liquidità:</b> fino a circa 167.000 € da anticipare prima del primo contributo (IVA esclusa). L’IVA si anticipa e si recupera come sempre.</div>
-</div></section>
-
-<section id="risultati"><div class="wrap">
- <div class="eyebrow">7 · Di chi sono i risultati</div>
- <h2 class="rv">Delle agenzie <span class="gt">che li pagano.</span></h2>
- <div class="grid g2" style="margin-top:34px">
-  <div class="card rv"><h3>Oggi</h3><p>Quello che Neeedaverse sviluppa è delle agenzie che lo pagano ed è risultato del progetto. Fino alla fine del progetto ciascuna agenzia usa i risultati per la propria attività e <b>nessuna li dà a terzi senza il consenso dell’altra.</b></p></div>
-  <div class="card rv"><h3>A fine progetto</h3><p>Di chi sarà, in che parte e come si potrà offrire ad altri (per esempio ad altre associazioni) si decide con un <b>accordo integrativo fra le due agenzie</b>, sulla base di un rapporto di valorizzazione.</p></div>
+  <div class="mtm grid"><p><b>Feb 2027</b> · parte il progetto.</p><p><b>Giu 2028</b> · ≈ 133.000 € e ≈ 166.600 € da anticipare.</p><p><b>Lug 2028</b> · contributo 2027.</p><p><b>Lug 2029</b> · saldo 2028.</p></div>
  </div>
 </div></section>
 
 <section id="rischi"><div class="wrap">
  <div class="eyebrow">8 · I rischi da conoscere</div>
- <h2 class="rv">Che cosa può andare storto, <span class="gt">e come lo evitiamo.</span></h2>
- <div class="card rv" style="margin-top:34px;padding:10px 34px" id="rk"></div>
+ <h2 class="rv">Che cosa può <span class="gt">andare storto.</span></h2>
+ <p class="lead rv">Tocca un rischio per vedere come lo evitiamo.</p>
+ <div class="risks rv" id="rkb"></div>
+ <div class="card rv" id="rkd" style="margin-top:22px;min-height:150px"></div>
 </div></section>
 
 <section id="domanda" class="lt"><div class="wrap">
  <div class="eyebrow">9 · Che cosa serve da voi per la domanda</div>
- <h2 class="rv">Da ciascuna agenzia, <span class="gt">al più presto.</span></h2>
- <p class="lead rv">Il 17/12/2026 incontriamo il consulente. Spunta ciò che è già pronto: il segno resta solo su questo schermo.</p>
+ <h2 class="rv">Da voi, <span class="gt">al più presto.</span></h2>
+ <p class="lead rv">Incontro con il consulente il 17/12/2026. Spunta ciò che è pronto.</p>
  <div class="grid g2" style="margin-top:40px">
   <div class="card rv ck"><h3 class="o" style="margin-bottom:6px">Dati societari</h3>
-   <label><input type="checkbox"><span>ragione sociale esatta, sede, codice fiscale e P.IVA, ATECO, PEC, IBAN</span></label>
-   <label><input type="checkbox"><span>numero di addetti, fatturato e totale di bilancio degli ultimi due esercizi (servono per dire se siete piccole imprese: da questo dipende il 60%)</span></label>
-   <label><input type="checkbox"><span>legale rappresentante: nome, data e luogo di nascita, codice fiscale, residenza</span></label></div>
+   <label><input type="checkbox"><span>Ragione sociale, sede, C.F., P.IVA, ATECO, PEC, IBAN</span></label>
+   <label><input type="checkbox"><span>Addetti, fatturato e bilancio degli ultimi due esercizi</span></label>
+   <label><input type="checkbox"><span>Legale rappresentante: dati anagrafici completi</span></label></div>
   <div class="card rv ck"><h3 class="o" style="margin-bottom:6px">Dichiarazioni allegate alla domanda</h3>
-   <label><input type="checkbox"><span>l’impresa non è «in difficoltà» e non ha aiuti illegali da restituire</span></label>
-   <label><input type="checkbox"><span>imprese collegate o associate (quote sopra il 25%) e titolare effettivo (antiriciclaggio)</span></label>
-   <label><input type="checkbox"><span>risultati degli ultimi due esercizi: utile o perdita, export, persone e spese in R&amp;S</span></label></div>
+   <label><input type="checkbox"><span>Impresa non in difficoltà, nessun aiuto illegale da restituire</span></label>
+   <label><input type="checkbox"><span>Imprese collegate e titolare effettivo</span></label>
+   <label><input type="checkbox"><span>Risultati degli ultimi due esercizi: utile, export, spese R&amp;S</span></label></div>
   <div class="card rv ck"><h3 class="o" style="margin-bottom:6px">Persone e impegno</h3>
-   <label><input type="checkbox"><span>Philipp: è amministratore delegato? Diventerà socio, e con quale quota, prima della domanda?</span></label>
-   <label><input type="checkbox"><span>conferma delle persone e delle giornate della tabella del punto 4</span></label>
-   <label><input type="checkbox"><span>un impegno scritto a sostenere il progetto (anche via e-mail)</span></label></div>
+   <label><input type="checkbox"><span>Philipp: amministratore delegato o socio?</span></label>
+   <label><input type="checkbox"><span>Conferma di persone e giornate</span></label>
+   <label><input type="checkbox"><span>Impegno scritto a sostenere il progetto</span></label></div>
   <div class="card rv" style="display:flex;flex-direction:column;justify-content:center"><span class="tag">Avanzamento</span><div class="num gt" id="pc">0 / 9</div><div class="prog"><i id="pb"></i></div><div class="cap">voci pronte</div></div>
  </div>
 </div></section>
 
 <section id="decisioni"><div class="wrap">
  <div class="eyebrow">10 · Le decisioni da prendere all’incontro</div>
- <h2 class="rv">Otto decisioni, <span class="gt">poi si parte.</span></h2>
- <p class="lead rv">Servono per presentare la domanda alla Provincia. La data si definisce con il consulente. Scegli un’opzione per ciascuna: in basso si forma il riepilogo da copiare.</p>
+ <h2 class="rv">Otto scelte, <span class="gt">poi si parte.</span></h2>
+ <p class="lead rv">Una scelta per riga. In basso si forma il riepilogo da copiare.</p>
  <div style="margin-top:34px" id="dc"></div>
+</div></section>
+
+<section id="documenti" class="lt"><div class="wrap">
+ <div class="eyebrow">In profondità</div>
+ <h2 class="rv">Tutto il dettaglio <span class="gt">è nei PDF.</span></h2>
+ <div class="grid g2 docs" style="margin-top:36px">
+  <a class="card rv doc" href="assets/P04-PROGETTO-PER-LE-AGENZIE.pdf" download><span class="tag">Il progetto</span><h3>Progetto per le agenzie</h3><p>Che cosa, perché, chi, quando, quanto. Costi, persone, rischi, decisioni.</p><span class="dl">Scarica il PDF · 1,4 MB</span></a>
+  <a class="card rv doc" href="assets/P10-ROADMAP.pdf" download><span class="tag">I rilasci</span><h3>Roadmap</h3><p>I sette rilasci uno per uno: che cosa usate, chi lo usa, che cosa si misura.</p><span class="dl">Scarica il PDF · 0,6 MB</span></a>
+ </div>
 </div></section>
 
 <footer><div class="wrap">
  <div><img src="assets/logo-neeedaverse.png" alt="Neeedaverse"><div>Neeedaverse S.r.l. · Via Luigi Negrelli 9, 39100 Bolzano (BZ)<br>P.IVA 03323370217 · Capitale sociale 10.000 € i.v.</div></div>
- <div>Bozza del 14/12/2026 per l’incontro del 15/12, preparata da Neeedaverse S.r.l. per Benedict Niederkofler (Immobilien Niederkofler S.r.l.) e Philipp Arquin (Arquin Real Estate S.r.l.). Variante B, da valutare. Tutte le cifre sono stime da confermare insieme.</div>
+ <div>Bozza del 14/12/2026 · Variante B, da valutare · Cifre stimate, da confermare insieme.</div>
 </div></footer>
 <div id="dbar" role="status"><span>Scelte fatte <b><span id="dn">0</span>/8</b></span><button id="dcopy">Copia riepilogo</button></div>
 <div id="rec"><div><h3 class="o" style="font-size:24px">Riepilogo delle decisioni</h3><p style="color:var(--mu);font-size:15.5px;margin-top:6px">Il testo è selezionato: copialo e incollalo dove ti serve.</p><textarea id="rta" readonly></textarea><button id="rclose">Chiudi</button></div></div>
@@ -416,21 +411,21 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const fmt=v=>{const p=v.toFixed(2).split('.');return p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.')+','+p[1]+' €';};
 /* releases */
 const REL=[
- ['apr 2027','Contratto guidato','il contratto passo per passo, in italiano e tedesco, per il primo accordo','chi scrive i contratti nelle agenzie','tempo per scrivere un contratto; errori da correggere','Contratto guidato: ad agenzie e commercialisti'],
- ['lug 2027','Anagrafica e documenti','anagrafica unica e lettura dei documenti','chi apre le pratiche in agenzia','quante volte si ribatte lo stesso dato; dati letti correttamente dai documenti','Pratica senza ricopiare: ad agenzie e amministratori di immobili'],
- ['ott 2027','Tutti gli accordi e la verifica','tutti gli accordi, il canone zona per zona e il controllo del contratto prima dell’attestazione','agenti e collaboratori, per ogni comune','comuni coperti; calcoli del canone corretti; difformità trovate rispetto a una persona esperta','Contratto, canone e verifica per tutta la provincia: ad agenzie, commercialisti e associazioni'],
- ['gen 2028','Pratica completa','attestazione digitale, registrazione e comunicazioni dell’agenzia','le agenzie e il responsabile di zona che firma','giorni dalla richiesta all’attestazione; registrazioni senza dati ribattuti','La pratica completa dell’agenzia: ad agenzie e a chi rilascia le attestazioni'],
- ['apr 2028','Portale del proprietario','il portale del proprietario: contratti, documenti, scadenze','i proprietari, con la loro agenzia','proprietari che entrano nel portale; richieste e telefonate in meno','Portale del proprietario: servizio delle agenzie ai loro clienti'],
- ['lug 2028','Inquilini e scadenze','l’accesso degli inquilini e le scadenze per tutti','inquilini, proprietari e agenzie','scadenze presidiate; comunicazioni arrivate alla persona giusta','Inquilini e scadenze: servizio ai clienti, anche a pagamento'],
- ['ott 2028','Piattaforma completa','la piattaforma completa','agenzie, chi attesta, proprietari e inquilini','pratiche seguite dall’inizio alla fine nella piattaforma','Piattaforma completa su licenza: ad agenzie e associazioni']];
+ ['apr 2027','Contratto guidato','Il contratto passo per passo, in italiano e tedesco','Tempo per scrivere un contratto'],
+ ['lug 2027','Pratica senza ricopiare','Anagrafica unica e lettura dei documenti','Dati ribattuti e dati letti bene'],
+ ['ott 2027','Tutti gli accordi','Canone per zona e controllo prima dell’attestazione','Differenze trovate rispetto a una persona esperta'],
+ ['gen 2028','Pratica completa','Attestazione digitale, registrazione, comunicazioni','Giorni dalla richiesta all’attestazione'],
+ ['apr 2028','Portale del proprietario','Contratti, documenti e scadenze, con la sua agenzia','Telefonate e richieste in meno'],
+ ['lug 2028','Inquilini e scadenze','Accesso degli inquilini e scadenze per tutti','Scadenze presidiate'],
+ ['ott 2028','Piattaforma completa','Tutta la pratica, per tutti gli attori','Pratiche seguite dall’inizio alla fine']];
 const mIdx=[2,5,8,11,14,17,20];
 $('#dots').innerHTML='<div class="dtrack"></div><div class="dfill" id="dfill"></div>'+REL.map((r,i)=>`<button class="dot${i==0?' on':''}" data-i="${i}" aria-label="Rilascio ${i+1}, ${r[0]}: ${r[1]}" style="left:${(mIdx[i]+.5)/22*100}%;--k:${i}"><i></i><b>${i+1}</b><span>${r[0].replace(' 20',' ’')}</span></button>`).join('');
 let cur=0;const seen=new Set();
 function showRel(i,user){cur=i;const r=REL[i];if(user)seen.add(i);$$('.dot').forEach((d,k)=>{d.classList.toggle('on',k==i);d.classList.toggle('seen',seen.has(k)&&k!=i);});
  $('#dfill').style.width=`calc((${mIdx[i]-2}/18)*(100% - ${(2.5/22*100)}% - ${(100-20.5/22*100)}%))`;
  $('#rseen').textContent=seen.size;if(seen.size>0)$('#hint').style.opacity=.55;
- $('#rdet').innerHTML=`<div class="rtop"><div class="rdh"><span class="gt">Rilascio ${i+1}</span> · ${r[0]} · ${r[1]}</div><div class="rnav"><button id="rp" aria-label="Rilascio precedente" ${i==0?'disabled':''}>‹</button><button id="rn" aria-label="Rilascio successivo" ${i==6?'disabled':''}>›</button></div></div><div class="rd"><div><h4>Che cosa usate</h4><p>${r[2]}</p></div><div><h4>Chi lo usa</h4><p>${r[3]}</p></div><div><h4>Che cosa si misura</h4><p>${r[4]}</p></div><div><h4>Che cosa si vende, e a chi</h4><p>${r[5]}</p></div></div>`;
- gsap.fromTo('#rdet .rd div',{opacity:0,y:14},{opacity:1,y:0,duration:.4,stagger:.06});$('#rp').onclick=()=>showRel(cur-1,1);$('#rn').onclick=()=>showRel(cur+1,1);}
+ $('#rdet').innerHTML=`<div class="rtop"><div class="rdh"><span class="gt">${i+1}</span> · ${r[0]}</div><div class="rnav"><button id="rp" aria-label="Rilascio precedente" ${i==0?'disabled':''}>‹</button><button id="rn" aria-label="Rilascio successivo" ${i==6?'disabled':''}>›</button></div></div><h3 class="rbig">${r[1]}</h3><div class="rd"><div><h4>Che cosa avete</h4><p>${r[2]}</p></div><div><h4>Che cosa si misura</h4><p>${r[3]}</p></div></div>`;
+ gsap.fromTo('#rdet .rbig,#rdet .rd div',{opacity:0,y:14},{opacity:1,y:0,duration:.4,stagger:.06});$('#rp').onclick=()=>showRel(cur-1,1);$('#rn').onclick=()=>showRel(cur+1,1);}
 $$('.dot').forEach(d=>d.onclick=()=>showRel(+d.dataset.i,1)); showRel(0);
 $('#dots').addEventListener('keydown',e=>{if(e.key=='ArrowRight'&&cur<6){showRel(cur+1,1);$$('.dot')[cur].focus();}if(e.key=='ArrowLeft'&&cur>0){showRel(cur-1,1);$$('.dot')[cur].focus();}});
 /* work packages */
@@ -443,20 +438,16 @@ const WP=[['WP0','Coordinamento, protezione dei dati e regole sull’AI, rendico
 ['WP6','Il sito e il portale di proprietario e inquilino, i ruoli, stati e compiti, gli automatismi e le scadenze',10,20,'dic 2027 – ott 2028','Niederkofler'],
 ['WP7','La registrazione all’Agenzia delle Entrate, le ricevute, l’F24 e l’IMI',6,12,'ago 2027 – feb 2028','Niederkofler'],
 ['WP8','Il pilota in due tempi (prima interno, poi con i clienti), la misura, la chiusura',11,21,'gen – nov 2028','tutte e due']];
+const WN={WP0:'Coordinamento',WP1:'Regole come dati',WP2:'Base comune',WP3:'Il contratto',WP4:'La verifica',WP5:'Area associazione',WP6:'Portale',WP7:'Registrazione',WP8:'Il pilota'};
 const gcol=g=>g=='Arquin'?'linear-gradient(90deg,#F45FA8,#8E8FE8)':g=='Niederkofler'?'linear-gradient(90deg,#F9A03F,#F45FA8)':'linear-gradient(90deg,#F9A03F,#8E8FE8)';
-$('#gr').innerHTML=WP.map(w=>`<div class="gr" data-w="${w[0]}" title="${w[0]}: ${w[1].replace(/"/g,'')}"><span class="w">${w[0]}</span><div class="tr"><div class="fl" style="left:${w[2]/22*100}%;width:${(w[3]-w[2]+1)/22*100}%;background:${gcol(w[5])}">${w[4]}</div></div><span class="gd">${w[5]}</span></div>`).join('');
-$('#wpd').innerHTML=WP.map(w=>`<div class="wpl" data-w="${w[0]}"><span class="w gt">${w[0]}</span><p>${w[1]}</p></div>`).join('');
+$('#gr').innerHTML=WP.map(w=>`<div class="gr" data-w="${w[0]}" title="${w[0]}: ${w[1].replace(/"/g,'')}"><span class="w">${WN[w[0]]}</span><div class="tr"><div class="fl" style="left:${w[2]/22*100}%;width:${(w[3]-w[2]+1)/22*100}%;background:${gcol(w[5])}">${w[4]}</div></div><span class="gd">${w[5]}</span></div>`).join('');
 /* people */
-const PN=[['Benedict',56,'comitato, revisione legale dei testi, regole della zona, giudizio esperto, pilota a Brunico'],['Octavia',54,'contratto composto dalle regole, documenti accessori, portale, pilota a Bolzano'],['Lukas',48,'casi dei contratti di Brunico, contratti già in corso, collaudi, pilota'],['Sara',44,'registrazioni reali, ricevute, F24 e IMI, stati e compiti'],['Fabian',36,'registrazioni e adempimenti, collaudi, pilota a Brunico'],['Nora',30,'foglio ore e documenti del progetto, anonimizzazione, sportello']];
-const PA=[['Philipp',18,'comitato, accordi, giudizio sulle attestazioni, pilota a Merano'],['Laura',101,'accordi e contratti tipo IT/DE, insieme di prova e misura della verifica, pilota'],['Cristina',90,'casi di calcolo, etichettatura, registrazioni di Merano, collaudi, pilota'],['Denise',88,'anonimizzazione, contratti già in corso di Merano, area dell’associazione, portale']];
-const pr=(a,c)=>a.map(p=>`<div class="pr"><div class="nm">${p[0]}<small>${p[2]}</small></div><div class="bd"><i style="width:${p[1]/101*100}%;background:${c}"></i></div><div class="gg">${p[1]}</div></div>`).join('');
-$('#ppn').innerHTML=pr(PN,'linear-gradient(90deg,#F9A03F,#F45FA8)');$('#ppa').innerHTML=pr(PA,'linear-gradient(90deg,#F45FA8,#8E8FE8)');
 /* costs */
 const C={n:{l:'Immobilien Niederkofler',rows:[['Personale interno (tariffe fisse della Provincia)',81296],['Spese generali forfettarie (20% del personale)',16259.2],['Forniture del progetto (cloud UE, AI, firma e SMS), comprate da voi',8724.51],['Neeedaverse S.r.l. (720 €/giornata) · 191 giornate',137520],['Consulenze (avvocato, test di sicurezza)',8211.31]],tot:252011.02,con:151206.61,cash:154455.82,net:'≈ 3.249 €'},
  a:{l:'Arquin Real Estate',rows:[['Personale interno (tariffe fisse della Provincia)',77112],['Spese generali forfettarie (20% del personale)',15422.4],['Forniture del progetto (cloud UE, AI, firma e SMS), comprate da voi',8275.49],['Neeedaverse S.r.l. (720 €/giornata) · 245 giornate',176400],['Consulenze (avvocato, test di sicurezza)',7788.69]],tot:284998.58,con:170999.15,cash:192464.18,net:'≈ 21.465 €'},
  t:{l:'Totale',rows:[['Personale interno (tariffe fisse della Provincia)',158408],['Spese generali forfettarie (20% del personale)',31681.6],['Forniture del progetto (cloud UE, AI, firma e SMS), comprate da voi',17000],['Neeedaverse S.r.l. (720 €/giornata) · 436 giornate',313920],['Consulenze (avvocato, test di sicurezza)',16000]],tot:537009.6,con:322205.76,cash:346920,net:'≈ 24.714 €'}};
 function showCost(k){const c=C[k];$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.k==k));
- $('#ct').innerHTML=`<tr><th>${c.l}</th><th class="r">Importo</th></tr>`+c.rows.map(r=>`<tr><td>${r[0]}</td><td class="r">${fmt(r[1])}</td></tr>`).join('')+`<tr class="tot"><td>Totale costi del progetto</td><td class="r">${fmt(c.tot)}</td></tr><tr class="tot hl"><td>Contributo della Provincia (60%)</td><td class="r">${fmt(c.con)}</td></tr><tr><td>Uscite di cassa (Neeedaverse, consulenze, forniture), IVA esclusa</td><td class="r">${fmt(c.cash)}</td></tr><tr class="tot hl"><td>Costo netto di cassa (uscite meno contributo)</td><td class="r"><span class="gt" style="font-family:Outfit;font-weight:700;font-size:21px">${c.net}</span></td></tr>`;}
+ $('#ct').innerHTML=`<div class="card cs"><span class="tag">Costo del progetto</span><div class="num">${fmt(c.tot)}</div></div><div class="card cs"><span class="tag">Contributo · 60%</span><div class="num gt">${fmt(c.con)}</div></div><div class="card cs"><span class="tag">Costo netto di cassa</span><div class="num gt">${c.net}</div></div>`;}
 $$('#tabs button').forEach(b=>b.onclick=()=>showCost(b.dataset.k));showCost('n');
 /* risks */
 const RK=[['Si spende meno dell’approvato','il contributo cala in proporzione; sotto il 50% si perde tutto e si restituisce','budget sul lavoro vero; avanzamento controllato ogni mese'],
@@ -466,16 +457,18 @@ const RK=[['Si spende meno dell’approvato','il contributo cala in proporzione;
 ['Le categorie di Laura, Cristina e Denise','a 176 € invece di 248, Arquin supererebbe il 70%','attività tecniche e operative documentate; verifica del consulente'],
 ['Un contratto firmato prima della domanda','il progetto risulta già iniziato: niente contributo','nessun incarico prima della domanda; prima solo preventivi'],
 ['Liquidità','fino a ≈ 167.000 € da anticipare prima del primo contributo','fatture mensili; impegno scritto sull’investimento']];
-$('#rk').innerHTML=RK.map(r=>`<div class="rk"><h4>${r[0]}</h4><p><small>Che cosa succede</small>${r[1]}</p><p><small>Come lo evitiamo</small>${r[2]}</p></div>`).join('');
+$('#rkb').innerHTML=RK.map((r,i)=>`<button aria-pressed="false" data-i="${i}">${r[0]}</button>`).join('');
+function showRk(i){$$('#rkb button').forEach((b,k)=>b.setAttribute('aria-pressed',k==i?'true':'false'));const r=RK[i];$('#rkd').innerHTML=`<h3 class="o">${r[0]}</h3><div class="a"><p><small>Che cosa succede</small>${r[1]}</p><p><small>Come lo evitiamo</small>${r[2]}</p></div>`;gsap.fromTo('#rkd .a p',{opacity:0,y:10},{opacity:1,y:0,duration:.35,stagger:.07});}
+$$('#rkb button').forEach(b=>b.onclick=()=>showRk(+b.dataset.i));showRk(0);
 /* decisions */
-const DC=[['Il perimetro','Tutte le funzioni dei nove pacchetti, o lo scenario ridotto (senza portale e registrazione: 399.829 €, contributo 239.897 €)?',['Nove pacchetti','Scenario ridotto']],
-['Il riequilibrio dello studio','Arquin paga 54 giornate di Neeedaverse in più e mette 86 giornate delle sue persone in più. Sì, oppure riequilibrio nell’accordo integrativo?',['Sì, nel R&S','Nell’accordo integrativo']],
-['Persone e giornate di ciascuna agenzia','Conferma della tabella del punto 4.',['Confermate','Da modificare']],
-['Il comitato di coordinamento','Due rappresentanti per parte, ogni mese nei primi sei mesi. Responsabili scientifici proposti: <b>Benedict</b> per il capofila, <b>Laura</b> per il partner.',['Confermato','Da modificare']],
-['La proprietà dei risultati','Decisa a fine progetto (punto 7).',['Confermato','Da rivedere']],
-['Brunico','Diventerà sede che attesta? Cambia come si descrive il doppio ruolo nel progetto.',['Sì','No']],
-['Chi firma e quando','L’accordo di cooperazione (prima o dopo la domanda, lo consiglia il consulente) e, solo dopo la domanda, il contratto con Neeedaverse.',['Prima della domanda','Dopo la domanda']],
-['La variante B','Nel 2027 tutta la pratica dell’agenzia, nel 2028 la piattaforma per proprietari e inquilini. Costi e contributo totali uguali; nel momento più pesante (giugno 2028) circa <b>6.200 € in più da anticipare per Niederkofler e 8.000 € per Arquin</b>; più lavoro delle vostre persone nel 2027.',['Variante B approvata','Da rivedere']]];
+const DC=[['Il perimetro','Nove pacchetti o scenario ridotto, senza portale e registrazione?',['Nove pacchetti','Scenario ridotto']],
+['Il riequilibrio dello studio','Arquin paga 54 giornate di Neeedaverse in più (38.880 €)?',['Sì, nel R&S','Nell’accordo integrativo']],
+['Persone e giornate','Conferma delle persone e delle giornate di ciascuna agenzia.',['Confermate','Da modificare']],
+['Il comitato','Benedict e Laura come responsabili scientifici.',['Confermato','Da modificare']],
+['La proprietà dei risultati','Si decide a fine progetto, con un accordo integrativo.',['Confermato','Da rivedere']],
+['Brunico','Diventa sede che attesta?',['Sì','No']],
+['Chi firma e quando','Accordo di cooperazione prima o dopo la domanda?',['Prima della domanda','Dopo la domanda']],
+['La variante B','2027 la pratica, 2028 il portale. A giugno 2028 circa 6.200 € in più da anticipare per Niederkofler e 8.000 € per Arquin.',['Variante B approvata','Da rivedere']]];
 $('#dc').innerHTML=DC.map((d,i)=>`<div class="dc rv"><div class="n gt">${i+1}</div><div><h3>${d[0]}</h3><p>${d[1]}</p><div class="opt">${d[2].map(o=>`<button aria-pressed="false" data-d="${i}">${o}</button>`).join('')}</div></div></div>`).join('');
 /* decisions recap */
 const pick={};
@@ -503,8 +496,7 @@ if(matchMedia('(pointer:fine)').matches)$$('.card').forEach(c=>{c.addEventListen
 ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{$('#sp').style.transform='scaleX('+s.progress+')';}});
 ScrollTrigger.create({trigger:'#decisioni',start:'top 70%',end:'bottom bottom',onToggle:s=>$('#dbar').classList.toggle('show',s.isActive)});
 $$('[data-c]').forEach(e=>{const v=+e.dataset.c,d=+e.dataset.d,o={x:0};e.textContent=d?'0,00':'0';ScrollTrigger.create({trigger:e,start:'top 92%',once:true,onEnter:()=>gsap.to(o,{x:v,duration:1.6,ease:'power2.out',onUpdate:()=>{const p=o.x.toFixed(d).split('.');e.textContent=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.')+(d?','+p[1]:'');}})});});
-$$('.gr').forEach(r=>{const f=on=>{const w=$('.wpl[data-w="'+r.dataset.w+'"]');if(w)w.classList.toggle('hl',on);r.classList.toggle('hl',on);};r.onmouseenter=()=>f(1);r.onmouseleave=()=>f(0);});
-$$('.wpl').forEach(w=>{const f=on=>{const r=$('.gr[data-w="'+w.dataset.w+'"]');if(r)r.classList.toggle('hl',on);w.classList.toggle('hl',on);};w.onmouseenter=()=>f(1);w.onmouseleave=()=>f(0);});
+$$('.gr').forEach(r=>{const w=WP.find(x=>x[0]==r.dataset.w);const f=on=>{r.classList.toggle('hl',on);if(on)$('#wpi').innerHTML=`<b>${WN[w[0]]}</b>${w[1]}`;};r.onmouseenter=()=>f(1);r.onfocus=()=>f(1);r.onclick=()=>f(1);r.tabIndex=0;});
 /* active nav */
 const ids=$$('#menu a').map(a=>a.getAttribute('href'));
 ids.forEach(id=>ScrollTrigger.create({trigger:id,start:'top 50%',end:'bottom 50%',onToggle:s=>{if(s.isActive)$$('#menu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==id));}}));
