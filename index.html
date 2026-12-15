@@ -29,7 +29,7 @@ section.lt .card{background:#fff;box-shadow:0 10px 30px -18px rgba(18,18,28,.25)
 section.lt .pill,section.lt .tabs,section.lt .gr:hover,section.lt .gr.hl{background:rgba(18,18,28,.04)}
 section.lt h2,section.lt h3,section.lt h4,section.lt b,section.lt strong{color:var(--tx)}
 section.lt .gt{background:linear-gradient(90deg,#D96A00,#C42B7F 55%,#5B5CCB);-webkit-background-clip:text;background-clip:text;color:transparent}
-section.lt .eyebrow:before{background:linear-gradient(90deg,#14b8a0,#2FE0C2)}
+section.lt .eyebrow{color:#0b7d6c}
 
 .navpdf{font-size:14.5px;font-weight:500;text-decoration:none;color:#0A0A12;background:#2FE0C2;border-radius:99px;padding:8px 18px;white-space:nowrap;transition:transform .2s,box-shadow .2s}.navpdf:hover{transform:translateY(-1px);box-shadow:0 8px 24px -8px rgba(47,224,194,.6)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.chips span{font-size:16px;border:1px solid var(--ln);border-radius:99px;padding:9px 18px;background:rgba(255,255,255,.04)}
@@ -44,7 +44,6 @@ section.lt .eyebrow:before{background:linear-gradient(90deg,#14b8a0,#2FE0C2)}
 #rdet .rd{grid-template-columns:1fr 1fr!important}#rdet .rd p{font-size:20px}@media(max-width:700px){#rdet .rd{grid-template-columns:1fr!important}}
 .big2{white-space:nowrap;font-size:clamp(24px,2.5vw,38px)!important}
 nav ul a{display:block;padding:14px 2px}
-@media(max-width:760px){.gantt{overflow-x:auto}.gantt .gm{min-width:640px}.gantt::after{content:"scorri →";display:block;font-size:12.5px;color:var(--mu);margin-top:8px;text-align:right}}
 /* nav */
 #sp{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:var(--g);z-index:60}
 nav{position:fixed;top:0;left:0;right:0;z-index:30;backdrop-filter:blur(14px);background:rgba(10,10,18,.72);border-bottom:1px solid var(--ln)}
@@ -63,7 +62,7 @@ nav ul a{text-decoration:none;transition:color .2s}nav ul a:hover,nav ul a.on{co
 @media(max-height:700px){.scue{display:none}}
 /* sections */
 section{padding:120px 0 40px;position:relative}
-.eyebrow{font-size:14px;letter-spacing:2.2px;text-transform:uppercase;color:var(--mu);margin-bottom:18px;display:flex;align-items:center;gap:12px}.eyebrow:before{content:'';width:34px;height:2px;background:var(--g);border-radius:2px;flex:none}
+.eyebrow{font-size:15px;color:#2FE0C2;margin-bottom:14px}
 h2{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-1.6px;font-weight:700;margin-bottom:22px;max-width:18ch}
 .lead{font-size:clamp(18px,2vw,22px);color:var(--mu);max-width:62ch;font-weight:400}
 .lead b{color:var(--tx);font-weight:500}
@@ -82,9 +81,9 @@ h2{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-1.6px;font-
 .orb{position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
 .heroin{position:relative;z-index:2}
 .heroart{position:absolute;right:-2vw;top:-14px;width:38vw;max-width:560px;height:480px;perspective:900px;pointer-events:none}
-.heroart .pl{position:absolute;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.035);padding:16px 20px;font-family:Outfit;backdrop-filter:blur(6px)}
-.heroart .pl small{display:block;font-family:Inter;color:#2FE0C2;font-size:12.5px;letter-spacing:.04em;margin-bottom:5px}
-.heroart .pl b{font-size:21px;font-weight:500;color:#fff}
+.heroart .pl{position:absolute;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.035);padding:9px 12px;border-radius:10px;font-family:Outfit;backdrop-filter:blur(6px)}
+.heroart .pl small{display:block;font-family:Inter;color:#2FE0C2;font-size:10.5px;margin-bottom:2px}
+.heroart .pl b{font-size:13px;font-weight:500;color:#fff}
 @media(max-width:1700px){.scue{display:none}}
 @media(max-width:1250px){.heroart{display:none}.hero .lead,.hero .meta{max-width:none}}
 /* video */
@@ -98,7 +97,7 @@ h2{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-1.6px;font-
 .card h3{font-size:26px;margin-bottom:10px;letter-spacing:-.5px;font-weight:700}
 .card p{color:var(--mu);font-size:17px}
 .card p b{color:var(--tx);font-weight:500}
-.tag{display:inline-block;font-size:13.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mu);margin-bottom:12px}
+.tag{display:inline-block;font-size:13.5px;color:var(--mu);margin-bottom:12px}
 .ba{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;margin-top:30px}
 .ba .big{font-family:Outfit;font-weight:700;font-size:clamp(40px,6vw,76px);letter-spacing:-2px;line-height:1}
 @media(max-width:700px){.ba{grid-template-columns:1fr}.ba svg{transform:rotate(90deg);justify-self:center}}
@@ -134,7 +133,7 @@ h2{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-1.6px;font-
 .dot.on i{background:var(--p);box-shadow:0 0 0 7px rgba(244,95,168,.3),0 0 30px rgba(244,95,168,.6)}
 .dot.on span{color:var(--tx)}
 .rd{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
-.rd div h4{font-size:13.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mu);font-family:Inter;font-weight:500;margin-bottom:6px}
+.rd div h4{font-size:13.5px;color:var(--mu);font-family:Inter;font-weight:500;margin-bottom:6px}
 .rd div p{font-size:18px;line-height:1.45}
 .rdh{font-family:Outfit;font-weight:700;font-size:30px;margin-bottom:20px}
 @media(max-width:900px){.rd{grid-template-columns:1fr 1fr}.dot{width:46px}.dot span{font-size:12px}.dot b{font-size:18px}}@media(max-width:560px){.rd{grid-template-columns:1fr}.dot{width:38px}.dot span{display:none}.bar .y small{display:none}.bar .y{font-size:22px}.bar{height:90px}}@media(max-width:900px){.scue{display:none}}
@@ -158,7 +157,7 @@ h2{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-1.6px;font-
 /* table */
 table{width:100%;border-collapse:collapse;font-size:17px}
 th,td{padding:14px 12px;text-align:left;border-top:1px solid var(--ln);vertical-align:top}
-th{font-size:13.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--mu);font-weight:500;border-top:0}
+th{font-size:13.5px;color:var(--mu);font-weight:500;border-top:0}
 td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
 tr.tot td{font-weight:500;color:var(--tx);border-top:1.5px solid rgba(255,255,255,.3)}
 tr.hl td{background:rgba(244,95,168,.08)}
@@ -194,7 +193,7 @@ tr.hl td{background:rgba(244,95,168,.08)}
 /* risks */
 .rk{display:grid;grid-template-columns:1.1fr 1.3fr 1.3fr;gap:20px;padding:20px 0;border-top:1px solid var(--ln)}
 .rk h4{font-size:18px;font-family:Outfit}
-.rk small{display:block;color:var(--mu);font-size:13px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:4px;font-family:Inter}
+.rk small{display:block;color:var(--mu);font-size:13px;margin-bottom:4px;font-family:Inter}
 .rk p{font-size:16.5px;color:var(--mu)}
 @media(max-width:760px){.rk{grid-template-columns:1fr;gap:8px}}
 /* decisions recap */
@@ -255,10 +254,10 @@ footer img{width:300px;margin-bottom:18px}
  <h1 class="rv">Ogni dato,<br><span class="gt">una volta.</span></h1>
  <p class="lead rv"><b>Takta</b> prepara i contratti di locazione in italiano e tedesco, li controlla prima dell’attestazione e ricorda ogni scadenza.</p>
  <div class="heroart" aria-hidden="true" id="art">
-  <div class="pl" style="left:4%;top:8%;width:270px" data-d="1"><small>1 · Contratto</small><b>in italiano e tedesco</b></div>
-  <div class="pl" style="left:22%;top:30%;width:270px" data-d="1.6"><small>2 · Verifica</small><b>prima dell’attestazione</b></div>
-  <div class="pl" style="left:8%;top:52%;width:270px" data-d="1.2"><small>3 · Registrazione</small><b>F24 e IMI pronti</b></div>
-  <div class="pl" style="left:26%;top:74%;width:270px" data-d="2"><small>4 · Scadenze</small><b>sempre presidiate</b></div>
+  <div class="pl" style="left:4%;top:8%;width:178px" data-d="1"><small>Contratto</small><b>in italiano e tedesco</b></div>
+  <div class="pl" style="left:22%;top:30%;width:178px" data-d="1.6"><small>Verifica</small><b>prima dell’attestazione</b></div>
+  <div class="pl" style="left:8%;top:52%;width:178px" data-d="1.2"><small>Registrazione</small><b>F24 e IMI pronti</b></div>
+  <div class="pl" style="left:26%;top:74%;width:178px" data-d="2"><small>Scadenze</small><b>sempre presidiate</b></div>
  </div>
 </div></header>
 
@@ -269,8 +268,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="sintesi"><div class="wrap">
- <div class="eyebrow">In una pagina</div>
- <h2 class="rv">Il progetto in <span class="gt">sei numeri.</span></h2>
+  <h2 class="rv">Il progetto in sei numeri.</h2>
  <p class="lead rv">Cifre stimate, da confermare insieme.</p>
  <div class="grid g3" style="margin-top:44px">
   <div class="card rv"><div class="num gt big2"><span data-c="537009.6" data-d="2">537.009,60</span> €</div><div class="cap">costo del progetto</div></div>
@@ -290,8 +288,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="percorso"><div class="wrap">
- <div class="eyebrow">Il percorso</div>
- <h2 class="rv">Nel 2027 la pratica. <span class="gt">Nel 2028 il portale.</span></h2>
+  <h2 class="rv">Nel 2027 la pratica. Nel 2028 il portale.</h2>
  <p class="lead rv">Sette rilasci, uno ogni tre mesi. Tocca un punto.</p>
  <div class="card rv" style="margin-top:40px;padding:34px 34px 30px">
   <div class="bar"><div class="t" style="left:0;width:calc(50% - 4px);background:linear-gradient(90deg,#F9A03F,#F45FA8)"></div><div class="t" style="left:calc(50% + 4px);width:calc(50% - 4px);background:linear-gradient(90deg,#F45FA8,#8E8FE8)"></div>
@@ -303,8 +300,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="pacchetti" class="lt"><div class="wrap">
- <div class="eyebrow">Che cosa si costruisce</div>
- <h2 class="rv">Nove pacchetti, <span class="gt">una guida ciascuno.</span></h2>
+  <h2 class="rv">Nove pacchetti, una guida ciascuno.</h2>
  <p class="lead rv">Tocca una riga per vedere che cosa costruisce.</p>
  <div class="card gantt rv" style="margin-top:40px;padding:26px 28px"><div class="gm">
   <div class="gh"><span>Pacchetto</span><div class="gy"><span>2027 (feb–dic)</span><span>2028 (gen–nov)</span></div><span style="text-align:right">guida</span></div>
@@ -313,8 +309,7 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="persone"><div class="wrap">
- <div class="eyebrow">Le vostre persone</div>
- <h2 class="rv">Chi fa cosa, <span class="gt">in giornate.</span></h2>
+  <h2 class="rv">Chi fa cosa, in giornate.</h2>
  <p class="lead rv">Le ore valgono solo se scritte dal primo giorno e firmate ogni mese.</p>
  <div class="grid g2" style="margin-top:44px">
   <div class="card rv"><span class="tag">Immobilien Niederkofler · capofila</span><div class="num">268 <small>giornate</small></div><div class="cap">circa 2 giornate al mese a persona</div></div>
@@ -323,16 +318,14 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="costi"><div class="wrap">
- <div class="eyebrow">Quanto costa e quanto rientra</div>
- <h2 class="rv">Il costo vero: <span class="gt">circa 24.700 € di cassa.</span></h2>
+  <h2 class="rv">Il costo vero: circa 24.700 € di cassa.</h2>
  <p class="lead rv">Il contributo copre anche il personale: per questo il costo di cassa è basso.</p>
  <div class="tabs rv" id="tabs"><button data-k="n" class="on">Immobilien Niederkofler</button><button data-k="a">Arquin Real Estate</button><button data-k="t">Totale</button></div>
  <div class="grid g3 rv" id="ct" style="margin-top:6px"></div>
 </div></section>
 
 <section id="liquidita" class="lt"><div class="wrap">
- <div class="eyebrow">Quando si paga, quando arriva il contributo</div>
- <h2 class="rv">Si paga prima, <span class="gt">il contributo arriva dopo.</span></h2>
+  <h2 class="rv">Si paga prima, il contributo arriva dopo.</h2>
  <p class="lead rv">Fatture mensili a 30 giorni. Il contributo arriva una volta l’anno, dopo il rendiconto.</p>
  <div class="grid g3" style="margin-top:44px">
   <div class="card rv"><span class="tag">Rata mensile media</span><div class="num">≈ 6.250 €</div><div class="cap">Niederkofler</div><div class="num" style="margin-top:14px">≈ 8.020 €</div><div class="cap">Arquin</div></div>
@@ -354,16 +347,14 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="rischi"><div class="wrap">
- <div class="eyebrow">I rischi da conoscere</div>
- <h2 class="rv">Che cosa può <span class="gt">andare storto.</span></h2>
+  <h2 class="rv">Che cosa può andare storto.</h2>
  <p class="lead rv">Tocca un rischio per vedere come lo evitiamo.</p>
  <div class="risks rv" id="rkb"></div>
  <div class="card rv" id="rkd" style="margin-top:22px;min-height:150px"></div>
 </div></section>
 
 <section id="domanda" class="lt"><div class="wrap">
- <div class="eyebrow">Che cosa serve da voi per la domanda</div>
- <h2 class="rv">Da voi, <span class="gt">al più presto.</span></h2>
+  <h2 class="rv">Da voi, al più presto.</h2>
  <p class="lead rv">Incontro con il consulente il 17/12/2026. Spunta ciò che è pronto.</p>
  <div class="grid g2" style="margin-top:40px">
   <div class="card rv ck"><h3 class="o" style="margin-bottom:6px">Dati societari</h3>
@@ -383,15 +374,13 @@ footer img{width:300px;margin-bottom:18px}
 </div></section>
 
 <section id="decisioni"><div class="wrap">
- <div class="eyebrow">Le decisioni da prendere all’incontro</div>
- <h2 class="rv">Otto scelte, <span class="gt">poi si parte.</span></h2>
+  <h2 class="rv">Otto scelte, poi si parte.</h2>
  <p class="lead rv">Una scelta per riga. In basso si forma il riepilogo da copiare.</p>
  <div style="margin-top:34px" id="dc"></div>
 </div></section>
 
 <section id="documenti" class="lt"><div class="wrap">
- <div class="eyebrow">In profondità</div>
- <h2 class="rv">Tutto il dettaglio <span class="gt">è nei PDF.</span></h2>
+  <h2 class="rv">Tutto il dettaglio è nei PDF.</h2>
  <div class="grid g2 docs" style="margin-top:36px">
   <a class="card rv doc" href="assets/P04-PROGETTO-PER-LE-AGENZIE.pdf" download><span class="tag">Il progetto</span><h3>Progetto per le agenzie</h3><p>Che cosa, perché, chi, quando, quanto. Costi, persone, rischi, decisioni.</p><span class="dl">Scarica il PDF · 1,4 MB</span></a>
   <a class="card rv doc" href="assets/P10-ROADMAP.pdf" download><span class="tag">I rilasci</span><h3>Roadmap</h3><p>I sette rilasci uno per uno: che cosa usate, chi lo usa, che cosa si misura.</p><span class="dl">Scarica il PDF · 0,6 MB</span></a>
@@ -440,7 +429,7 @@ const WP=[['WP0','Coordinamento, protezione dei dati e regole sull’AI, rendico
 ['WP8','Il pilota in due tempi (prima interno, poi con i clienti), la misura, la chiusura',11,21,'gen – nov 2028','tutte e due']];
 const WN={WP0:'Coordinamento',WP1:'Regole come dati',WP2:'Base comune',WP3:'Il contratto',WP4:'La verifica',WP5:'Area associazione',WP6:'Portale',WP7:'Registrazione',WP8:'Il pilota'};
 const gcol=g=>g=='Arquin'?'linear-gradient(90deg,#F45FA8,#8E8FE8)':g=='Niederkofler'?'linear-gradient(90deg,#F9A03F,#F45FA8)':'linear-gradient(90deg,#F9A03F,#8E8FE8)';
-$('#gr').innerHTML=WP.map(w=>`<div class="gr" data-w="${w[0]}" title="${w[0]}: ${w[1].replace(/"/g,'')}"><span class="w">${WN[w[0]]}</span><div class="tr"><div class="fl" style="left:${w[2]/22*100}%;width:${(w[3]-w[2]+1)/22*100}%;background:${gcol(w[5])}">${w[4]}</div></div><span class="gd">${w[5]}</span></div>`).join('');
+$('#gr').innerHTML=WP.map(w=>`<div class="gr" data-w="${w[0]}" title="${w[0]}: ${w[1].replace(/"/g,'')}"><span class="w">${WN[w[0]]}</span><div class="tr"><div class="fl" style="left:${w[2]/22*100}%;width:${(w[3]-w[2]+1)/22*100}%;background:${gcol(w[5])}">${w[4]}</div></div><span class="gd">${w[5]}</span><small class="dm">${w[4]}</small></div>`).join('');
 /* people */
 /* costs */
 const C={n:{l:'Immobilien Niederkofler',rows:[['Personale interno (tariffe fisse della Provincia)',81296],['Spese generali forfettarie (20% del personale)',16259.2],['Forniture del progetto (cloud UE, AI, firma e SMS), comprate da voi',8724.51],['Neeedaverse S.r.l. (720 €/giornata) · 191 giornate',137520],['Consulenze (avvocato, test di sicurezza)',8211.31]],tot:252011.02,con:151206.61,cash:154455.82,net:'≈ 3.249 €'},
@@ -501,4 +490,21 @@ $$('.gr').forEach(r=>{const w=WP.find(x=>x[0]==r.dataset.w);const f=on=>{r.class
 const ids=$$('#menu a').map(a=>a.getAttribute('href'));
 ids.forEach(id=>ScrollTrigger.create({trigger:id,start:'top 50%',end:'bottom 50%',onToggle:s=>{if(s.isActive)$$('#menu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==id));}}));
 </script>
+<style>
+.dm{display:none}
+@media(max-width:760px){
+ nav{background:#0A0A12;backdrop-filter:none}
+ section{padding:64px 0 8px}
+ .hero{padding-top:150px}
+ .gantt{padding:6px 16px!important}.gm{min-width:0}.gh{display:none}
+ .gr{grid-template-columns:1fr auto;gap:4px 12px;padding:14px 0}
+ .gr .tr{grid-column:1/-1;order:3;height:14px}
+ .gr .fl{font-size:0;padding:0}
+ .gr .dm{display:block;grid-column:1/-1;order:4;font-size:13.5px;color:var(--mu)}
+ .gr .w{font-size:16px}.gr .gd{font-size:13.5px}
+ #rkb{display:grid;gap:8px}#rkb button{width:100%;text-align:left;border-radius:12px;padding:13px 16px}
+ .tabs{display:grid;grid-template-columns:1fr 1fr 1fr;border-radius:14px;padding:4px;width:100%}.tabs button{padding:11px 4px;font-size:13.5px;border-radius:10px;white-space:normal;text-align:center}
+ .card,.stat{border-radius:16px}
+}
+</style>
 </body></html>
