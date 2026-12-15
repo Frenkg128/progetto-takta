@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Progetto Takta</title>
+<meta name="claude:search" content="Sito di presentazione di Takta, progetto di ricerca e sviluppo per una piattaforma bilingue italiano-tedesco sui contratti di locazione a canone concordato. Contiene un video di 50 secondi, il percorso in sette rilasci, i nove pacchetti di lavoro, persone, costi, pagamenti, rischi e decisioni. Stile scuro istituzionale con gradiente arancio, rosa e pervinca. Simile a un one-page di presentazione di progetto.">
+<meta name="description" content="Takta: il progetto R&S di Immobilien Niederkofler e Arquin Real Estate, sviluppato da Neeedaverse S.r.l. Variante B, da valutare. Dicembre 2026.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%230A0A12%27/%3E%3Cpath d=%27M14 18h36v9H37v22H27V27H14z%27 fill=%27%232FE0C2%27/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Outfit;font-weight:300;font-display:swap;src:url(fonts/outfit-latin-300-normal.woff2)}
+@font-face{font-family:Outfit;font-weight:500;font-display:swap;src:url(fonts/outfit-latin-500-normal.woff2)}
+@font-face{font-family:Outfit;font-weight:700;font-display:swap;src:url(fonts/outfit-latin-700-normal.woff2)}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2)}
+:root{--g:linear-gradient(90deg,#F9A03F,#F45FA8 55%,#8E8FE8);--o:#F9A03F;--p:#F45FA8;--v:#8E8FE8;--bg:#0A0A12;--bg2:#10101a;--tx:#F4F4F8;--mu:#A0A0B8;--ln:rgba(255,255,255,.12);--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--tx);font-family:Inter,system-ui,sans-serif;font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4,.o{font-family:Outfit,sans-serif}
+.gt{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+a{color:inherit}
+.bgfx{position:fixed;inset:0;z-index:-1;background:radial-gradient(1100px 700px at 85% 0%,rgba(142,143,232,.16),transparent 60%),radial-gradient(900px 700px at 0% 100%,rgba(249,160,63,.10),transparent 60%),var(--bg)}
+.bgfx:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:80px 80px;mask-image:linear-gradient(#000,transparent 85%)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* sezioni chiare */
+section.lt{background:#F2F3F5;--bg2:#fff;--tx:#12121c;--mu:#555568;--ln:rgba(18,18,28,.13);color:var(--tx);position:relative}
+section.lt .card{background:#fff;box-shadow:0 10px 30px -18px rgba(18,18,28,.25)}
+section.lt .pill,section.lt .tabs,section.lt .gr:hover,section.lt .gr.hl{background:rgba(18,18,28,.04)}
+section.lt h2,section.lt h3,section.lt h4,section.lt b,section.lt strong{color:var(--tx)}
+section.lt .gt{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+section.lt .eyebrow:before{background:linear-gradient(90deg,#14b8a0,#2FE0C2)}
+/* nav */
+#sp{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:var(--g);z-index:60}
+nav{position:fixed;top:0;left:0;right:0;z-index:30;backdrop-filter:blur(14px);background:rgba(10,10,18,.72);border-bottom:1px solid var(--ln)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.wm{font-family:Outfit;font-weight:700;font-size:32px;letter-spacing:-.5px;text-decoration:none;color:#2FE0C2;padding-right:4px;line-height:1}
+nav ul{display:flex;gap:26px;list-style:none;font-size:15.5px;color:var(--mu)}
+nav ul a{text-decoration:none;transition:color .2s}nav ul a:hover,nav ul a.on{color:var(--tx)}
+.stamp{font-size:13.5px;letter-spacing:.4px;color:var(--mu);border:1px solid var(--ln);border-radius:99px;padding:6px 14px;white-space:nowrap}
+@media(max-width:1020px){nav .wrap{flex-wrap:wrap;height:auto;padding:10px 0 4px}nav ul{order:3;width:100%;overflow-x:auto;gap:22px;padding:8px 0 10px;white-space:nowrap;scrollbar-width:none;font-size:15px}nav ul::-webkit-scrollbar{display:none}html{scroll-padding-top:124px}.hero{padding-top:190px}}
+@media(max-width:600px){.stamp{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.scue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mu);text-align:center;text-decoration:none}
+.scue i{display:block;width:2px;height:34px;margin:8px auto 0;background:linear-gradient(var(--p),transparent);animation:drop 1.6s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-height:700px){.scue{display:none}}
+/* sections */
+section{padding:120px 0 40px;position:relative}
+.eyebrow{font-size:14px;letter-spacing:2.2px;text-transform:uppercase;color:var(--mu);margin-bottom:18px;display:flex;align-items:center;gap:12px}.eyebrow:before{content:'';width:34px;height:2px;background:var(--g);border-radius:2px;flex:none}
+h2{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-1.6px;font-weight:700;margin-bottom:22px;max-width:18ch}
+.lead{font-size:clamp(18px,2vw,22px);color:var(--mu);max-width:62ch;font-weight:400}
+.lead b{color:var(--tx);font-weight:500}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.03));background-color:var(--bg2);border:1px solid var(--ln);border-radius:var(--r);padding:30px;transform-style:preserve-3d;transition:border-color .3s,transform .25s ease-out}
+.card:hover{border-color:rgba(244,95,168,.45)}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.g3,.g4{grid-template-columns:1fr 1fr}}@media(max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.rv{opacity:0;transform:translateY(40px)}
+/* hero */
+.hero{padding-top:150px;min-height:100vh;display:flex;align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,92px);line-height:1;letter-spacing:-.04em;font-weight:700;max-width:10.5ch;margin:18px 0 28px}.hero .lead,.hero .meta{max-width:640px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.pill{font-size:14px;border:1px solid var(--ln);border-radius:99px;padding:8px 16px;color:var(--mu);background:rgba(255,255,255,.03)}
+.pill b{color:var(--tx);font-weight:500}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
+.heroin{position:relative;z-index:2}
+.heroart{position:absolute;right:-2vw;top:90px;width:38vw;max-width:560px;height:600px;perspective:900px;pointer-events:none}
+.heroart .pl{position:absolute;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.035);padding:16px 20px;font-family:Outfit;backdrop-filter:blur(6px)}
+.heroart .pl small{display:block;font-family:Inter;color:#2FE0C2;font-size:12.5px;letter-spacing:.04em;margin-bottom:5px}
+.heroart .pl b{font-size:21px;font-weight:500;color:#fff}
+@media(max-width:1700px){.scue{display:none}}
+@media(max-width:1250px){.heroart{display:none}.hero .lead,.hero .meta{max-width:none}}
+/* video */
+.vid{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--ln);background:#000;box-shadow:0 40px 120px -30px rgba(244,95,168,.35)}
+.vid video{display:block;width:100%;height:auto}
+.vbadge{margin-top:14px;font-size:14px;color:var(--mu);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+/* numbers */
+.num{font-family:Outfit;font-weight:700;font-size:clamp(38px,4.6vw,58px);letter-spacing:-1.5px;line-height:1.05}
+.num small{font-size:.45em;letter-spacing:0;font-weight:500}
+.cap{color:var(--mu);font-size:16px;margin-top:8px;line-height:1.45}
+.card h3{font-size:26px;margin-bottom:10px;letter-spacing:-.5px;font-weight:700}
+.card p{color:var(--mu);font-size:17px}
+.card p b{color:var(--tx);font-weight:500}
+.tag{display:inline-block;font-size:13.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mu);margin-bottom:12px}
+.ba{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;margin-top:30px}
+.ba .big{font-family:Outfit;font-weight:700;font-size:clamp(40px,6vw,76px);letter-spacing:-2px;line-height:1}
+@media(max-width:700px){.ba{grid-template-columns:1fr}.ba svg{transform:rotate(90deg);justify-self:center}}
+/* roadmap */
+.rm{display:grid;grid-template-columns:1fr;gap:18px}
+.bar{position:relative;height:100px;margin:10px 0 6px}
+.bar .t{position:absolute;top:66px;height:22px;border-radius:11px}
+.bar .y{position:absolute;top:0;font-family:Outfit;font-weight:700;font-size:26px}
+.bar .y small{display:block;font-family:Inter;font-weight:400;font-size:13.5px;color:var(--mu)}
+.dots{position:relative;height:96px;margin-top:6px}
+.dtrack,.dfill{position:absolute;top:11px;height:3px;border-radius:2px}
+.dtrack{left:calc(2.5/22*100%);right:calc(100% - 20.5/22*100%);background:rgba(255,255,255,.14)}
+.dfill{left:calc(2.5/22*100%);width:0;background:var(--g);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.hint{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--tx);border:1px solid rgba(244,95,168,.5);background:rgba(244,95,168,.1);border-radius:99px;padding:8px 16px 8px 12px;margin-bottom:22px;transition:opacity .4s}
+.hint svg{animation:nudge 1.1s ease-in-out infinite}
+.hint em{font-style:normal;color:var(--mu)}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+@keyframes ring{0%{transform:scale(1);opacity:.95}80%,100%{transform:scale(3.1);opacity:0}}
+@keyframes blink{0%,100%{box-shadow:0 0 0 5px rgba(255,255,255,.12),0 0 0 rgba(244,95,168,0)}50%{box-shadow:0 0 0 5px rgba(244,95,168,.35),0 0 26px rgba(244,95,168,.85)}}
+.dot:focus-visible{outline:2px solid #fff;outline-offset:6px;border-radius:12px}
+.rnav{display:flex;gap:8px}
+.rnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.05);color:var(--tx);font-size:20px;cursor:pointer;transition:.2s;animation:blink 2s ease-in-out infinite}
+.rnav button:hover{background:var(--g);color:#10101a;border-color:transparent}
+.rnav button:disabled{opacity:.3;animation:none;cursor:default}
+.rtop{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.dot{position:absolute;top:0;transform:translateX(-50%);width:82px;border:0;background:none;color:var(--tx);cursor:pointer;font-family:inherit;text-align:center;padding:0 0 6px;--k:0}.dot:hover i{transform:scale(1.25)}
+.dot i{display:block;position:relative;width:26px;height:26px;border-radius:50%;margin:-1px auto 10px;background:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.12);transition:transform .25s,background .25s,box-shadow .25s;animation:blink 2s ease-in-out infinite;animation-delay:calc(var(--k)*.25s)}
+.dot i:before{content:'';position:absolute;inset:0;border-radius:50%;border:2px solid #F45FA8;animation:ring 2s ease-out infinite;animation-delay:calc(var(--k)*.25s)}
+.dot.seen i{background:var(--g);animation:none}.dot.seen i:before{display:none}
+.dot.on i{background:var(--p);animation:none;transform:scale(1.2);box-shadow:0 0 0 7px rgba(244,95,168,.3),0 0 30px rgba(244,95,168,.6)}.dot.on i:before{display:none}
+.dot b{display:block;font-family:Outfit;font-weight:700;font-size:20px;line-height:1}
+.dot span{display:block;font-size:14px;color:var(--mu);line-height:1.3;margin-top:3px}
+.dot.on i{background:var(--p);box-shadow:0 0 0 7px rgba(244,95,168,.3),0 0 30px rgba(244,95,168,.6)}
+.dot.on span{color:var(--tx)}
+.rd{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
+.rd div h4{font-size:13.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mu);font-family:Inter;font-weight:500;margin-bottom:6px}
+.rd div p{font-size:18px;line-height:1.45}
+.rdh{font-family:Outfit;font-weight:700;font-size:30px;margin-bottom:20px}
+@media(max-width:900px){.rd{grid-template-columns:1fr 1fr}.dot{width:46px}.dot span{font-size:12px}.dot b{font-size:18px}}@media(max-width:560px){.rd{grid-template-columns:1fr}.dot{width:38px}.dot span{display:none}.bar .y small{display:none}.bar .y{font-size:22px}.bar{height:90px}}@media(max-width:900px){.scue{display:none}}
+.out{margin-top:18px;font-size:15px;color:var(--mu)}
+.out b{color:var(--tx);font-weight:500}
+/* gantt */
+.gantt{margin-top:34px;overflow-x:auto}
+.gm{min-width:860px}
+.gh{display:grid;grid-template-columns:76px 1fr 130px;gap:14px;font-size:13.5px;color:var(--mu);margin-bottom:8px;letter-spacing:.4px}
+.gy{display:grid;grid-template-columns:11fr 11fr;text-align:left;font-family:Outfit;font-weight:700;font-size:15px;color:var(--tx)}
+.gr{display:grid;grid-template-columns:76px 1fr 130px;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--ln)}
+.gr .w{font-family:Outfit;font-weight:700;font-size:17px}
+.gr .tr{position:relative;height:34px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px calc(100%/22));border-radius:6px}
+.gr .fl{position:absolute;top:2px;bottom:2px;border-radius:8px;display:flex;align-items:center;padding:0 12px;font-size:13.5px;color:#10101a;font-weight:500;white-space:nowrap;overflow:hidden;transform-origin:left;transform:scaleX(0)}
+.gr .gd{font-size:15px;color:var(--mu);text-align:right}
+.gd2{font-size:15px;color:var(--mu);padding:4px 0 0 90px;margin-top:-4px;font-size:14.5px}
+.wp-d{display:grid;grid-template-columns:1fr;gap:0}
+.gr{transition:background .2s}.gr:hover,.gr.hl{background:rgba(255,255,255,.05)}.wpl{transition:background .2s,padding .2s;padding:8px 0 10px;display:grid;grid-template-columns:76px 1fr;gap:14px;border-top:1px solid var(--ln)}
+.wpl .w{font-family:Outfit;font-weight:700}.wpl.hl{background:rgba(244,95,168,.09)}
+.wpl p{font-size:17px;color:var(--mu)}
+/* table */
+table{width:100%;border-collapse:collapse;font-size:17px}
+th,td{padding:14px 12px;text-align:left;border-top:1px solid var(--ln);vertical-align:top}
+th{font-size:13.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--mu);font-weight:500;border-top:0}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+tr.tot td{font-weight:500;color:var(--tx);border-top:1.5px solid rgba(255,255,255,.3)}
+tr.hl td{background:rgba(244,95,168,.08)}
+.tabs{display:inline-flex;border:1px solid var(--ln);border-radius:99px;padding:4px;margin:26px 0 18px;background:rgba(255,255,255,.03);flex-wrap:wrap}
+.tabs button{border:0;background:none;color:var(--mu);font-family:Outfit;font-weight:500;font-size:16px;padding:10px 22px;border-radius:99px;cursor:pointer;transition:.25s}
+.tabs button.on{background:var(--g);color:#10101a;font-weight:700}
+.tw{overflow-x:auto}
+.note{margin-top:18px;font-size:16.5px;color:var(--mu);border-left:3px solid;border-image:var(--g) 1;padding:4px 0 4px 18px;max-width:82ch}
+.note b{color:var(--tx);font-weight:500}
+/* people */
+.pp{display:grid;gap:10px;margin-top:6px}
+.pr{display:grid;grid-template-columns:1fr 56px;gap:6px 14px;align-items:end;font-size:15px;padding-bottom:10px}.pr .bd{grid-column:1/3;grid-row:2}.pr .gg{grid-column:2;grid-row:1}
+.pr .nm{font-family:Outfit;font-weight:500;font-size:17px}
+.pr .bd{height:12px;border-radius:6px;background:rgba(255,255,255,.07);overflow:hidden}
+.pr .bd i{display:block;height:100%;border-radius:6px;transform-origin:left;transform:scaleX(0)}
+.pr .gg{text-align:right;font-family:Outfit;font-weight:700;font-size:22px}
+.pr small{display:block;color:var(--mu);font-size:14.5px;font-family:Inter;font-weight:400;line-height:1.4;margin-top:2px}
+
+/* money timeline */
+.mt{position:relative;margin:40px 0 10px;padding-top:6px}
+.mt .axis{height:6px;border-radius:3px;background:var(--g);position:relative}
+.mt .ev{position:absolute;top:-8px;transform:translateX(-50%);width:210px;text-align:center}
+.mt .ev i{display:block;width:22px;height:22px;border-radius:50%;background:#fff;margin:0 auto 12px;box-shadow:0 0 0 6px rgba(255,255,255,.12)}
+.mt .ev b{display:block;font-family:Outfit;font-size:17px;font-weight:700}
+.mt .ev span{font-size:15px;color:var(--mu);line-height:1.35;display:block}
+.mt .yrs{display:flex;justify-content:space-between;font-family:Outfit;font-weight:700;margin-top:6px;color:var(--mu);font-size:14px}
+.mtx{min-height:210px}
+@media(max-width:900px){.mt{display:none}.mtm{display:grid!important}}
+.mtm{display:none;gap:12px}
+.split{display:grid;grid-template-columns:345fr 192fr;border-radius:14px;overflow:hidden;margin:20px 0 8px;font-family:Outfit;font-weight:700;text-align:center}
+.split div{padding:18px 8px;font-size:15px}
+.split div b{display:block;font-size:24px}
+/* risks */
+.rk{display:grid;grid-template-columns:1.1fr 1.3fr 1.3fr;gap:20px;padding:20px 0;border-top:1px solid var(--ln)}
+.rk h4{font-size:18px;font-family:Outfit}
+.rk small{display:block;color:var(--mu);font-size:13px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:4px;font-family:Inter}
+.rk p{font-size:16.5px;color:var(--mu)}
+@media(max-width:760px){.rk{grid-template-columns:1fr;gap:8px}}
+/* decisions recap */
+const pick={};
+function dbar(){const n=Object.keys(pick).length;$('#dn').textContent=n;}
+document.addEventListener('click',e=>{const b=e.target.closest('.opt button');if(!b)return;const d=b.dataset.d,was=b.getAttribute('aria-pressed')=='true';b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));if(was)delete pick[d];else{b.setAttribute('aria-pressed','true');pick[d]=b.textContent;}dbar();});
+function recap(){return 'Takta · decisioni dell’incontro (variante B, bozza del 14/12/2026)\n\n'+DC.map((d,i)=>`${i+1}. ${d[0]}: ${pick[i]||'da decidere'}`).join('\n')+'\n\nCifre stimate da confermare insieme.';}
+$('#dcopy').onclick=async()=>{const t=recap();try{await navigator.clipboard.writeText(t);$('#dcopy').textContent='Copiato ✓';setTimeout(()=>$('#dcopy').textContent='Copia riepilogo',1800);}catch(_){$('#rta').value=t;$('#rec').classList.add('show');$('#rta').select();}};
+$('#rclose').onclick=()=>$('#rec').classList.remove('show');
+/* checklist */
+.ck label{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--ln);cursor:pointer;font-size:17px;align-items:flex-start}
+.ck input{appearance:none;flex:none;width:24px;height:24px;border-radius:8px;border:1.5px solid rgba(255,255,255,.3);margin-top:1px;cursor:pointer;transition:.2s;display:grid;place-content:center}
+.ck input:checked{background:var(--g);border-color:transparent}
+.ck input:checked:after{content:"✓";color:#10101a;font-weight:700;font-size:15px}
+.ck input:checked+span{color:var(--mu)}
+.prog{height:8px;background:rgba(255,255,255,.08);border-radius:4px;margin:6px 0 4px;overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--g);transition:width .4s}
+/* decisions */
+.dc{display:grid;grid-template-columns:70px 1fr;gap:22px;padding:28px 0;border-top:1px solid var(--ln)}
+.dc .n{font-family:Outfit;font-weight:700;font-size:54px;line-height:1;letter-spacing:-2px}
+.dc h3{font-size:24px;margin-bottom:6px;letter-spacing:-.4px}
+.dc p{color:var(--mu);font-size:17.5px;max-width:70ch}
+.dc p b{color:var(--tx);font-weight:500}
+.opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.opt button{font-family:Inter;font-size:15.5px;border:1.5px solid var(--ln);border-radius:99px;padding:9px 18px;color:var(--tx);background:rgba(255,255,255,.04);cursor:pointer;transition:.2s}
+.opt button:hover{border-color:rgba(244,95,168,.7);transform:translateY(-1px)}
+.opt button[aria-pressed=true]{background:var(--g);color:#10101a;border-color:transparent;font-weight:500}
+#dbar{position:fixed;left:50%;bottom:22px;transform:translate(-50%,140px);z-index:40;display:flex;align-items:center;gap:18px;padding:12px 14px 12px 24px;border-radius:99px;background:rgba(16,16,26,.94);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(12px);box-shadow:0 20px 60px -10px rgba(0,0,0,.7);transition:transform .5s cubic-bezier(.2,.8,.2,1);font-size:16px;white-space:nowrap}
+#dbar.show{transform:translate(-50%,0)}
+#dbar b{font-family:Outfit;font-weight:700;font-size:20px}
+#dbar button{font-family:Outfit;font-weight:700;font-size:16px;border:0;border-radius:99px;padding:12px 22px;background:var(--g);color:#10101a;cursor:pointer}
+#rec{position:fixed;inset:0;z-index:70;background:rgba(5,5,10,.8);display:none;align-items:center;justify-content:center;padding:20px}
+#rec.show{display:flex}#rec div{width:min(720px,100%);background:var(--bg2);border:1px solid var(--ln);border-radius:24px;padding:28px}
+#rec textarea{width:100%;height:320px;background:#0a0a12;color:var(--tx);border:1px solid var(--ln);border-radius:14px;padding:16px;font:15.5px/1.55 Inter;resize:none;margin:14px 0}
+#rec button{font-family:Outfit;font-weight:700;border:0;border-radius:99px;padding:12px 22px;background:var(--g);color:#10101a;cursor:pointer;font-size:16px;margin-right:8px}#rec button.g{background:rgba(255,255,255,.1);color:var(--tx)}
+@media(max-width:560px){#dbar{gap:10px;padding:10px 10px 10px 16px;font-size:14.5px}#dbar b{font-size:17px}#dbar button{padding:10px 14px;font-size:14.5px}}
+@media(max-width:600px){.dc{grid-template-columns:44px 1fr;gap:12px}.dc .n{font-size:36px}}
+/* footer */
+footer{margin-top:120px;border-top:1px solid var(--ln);padding:56px 0 70px;color:var(--mu);font-size:14.5px}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
+footer img{width:300px;margin-bottom:18px}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+.out-l{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.out-l span{font-size:14.5px;border:1px dashed rgba(255,255,255,.25);border-radius:99px;padding:7px 16px;color:var(--mu);text-decoration:line-through;text-decoration-color:rgba(244,95,168,.6)}
+.hn{font-size:13px;color:var(--mu);margin-top:8px}
+</style>
+</head>
+<body>
+<div class="bgfx"></div>
+<div id="sp"></div>
+<nav><div class="wrap">
+ <a class="wm" href="#top" aria-label="Takta">Takta</a>
+ <ul id="menu"><li><a href="#sintesi">In una pagina</a></li><li><a href="#percorso">Percorso</a></li><li><a href="#pacchetti">Pacchetti</a></li><li><a href="#persone">Persone</a></li><li><a href="#costi">Costi</a></li><li><a href="#liquidita">Pagamenti</a></li><li><a href="#rischi">Rischi</a></li><li><a href="#decisioni">Decisioni</a></li></ul>
+ <span class="stamp">Variante B · da valutare · dic 2026</span>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap heroin">
+ <div class="eyebrow">Progetto R&amp;S in cooperazione</div>
+ <h1 class="rv">Ogni dato <span class="gt">una volta.</span> Ogni scadenza <span class="gt">presidiata.</span></h1>
+ <p class="lead rv"><b>Takta</b> prepara i contratti di locazione in italiano e tedesco, li controlla prima dell’attestazione e ricorda ogni scadenza.</p>
+ <div class="meta rv"><span class="pill"><b>Niederkofler</b> · capofila</span><span class="pill"><b>Arquin</b> · partner</span><span class="pill">Sviluppo <b>Neeedaverse</b></span></div>
+ <div class="heroart" aria-hidden="true" id="art">
+  <div class="pl" style="left:4%;top:8%;width:270px" data-d="1"><small>1 · Contratto</small><b>in italiano e tedesco</b></div>
+  <div class="pl" style="left:22%;top:30%;width:270px" data-d="1.6"><small>2 · Verifica</small><b>prima dell’attestazione</b></div>
+  <div class="pl" style="left:8%;top:52%;width:270px" data-d="1.2"><small>3 · Registrazione</small><b>F24 e IMI pronti</b></div>
+  <div class="pl" style="left:26%;top:74%;width:270px" data-d="2"><small>4 · Scadenze</small><b>sempre presidiate</b></div>
+ </div>
+<a class="scue" href="#video">Scorri<i></i></a>
+</div></header>
+
+<section id="video" style="padding-top:20px"><div class="wrap">
+ <div class="eyebrow">46 secondi per capire tutto</div>
+ <div class="vid rv"><video controls playsinline preload="metadata" poster="assets/poster.jpg"><source src="assets/takta-presentazione.mp4" type="video/mp4"></video></div>
+ <div class="vbadge"><span>Il progetto in un video: che cosa, come, quando, quanto.</span><span>Con audio</span></div>
+</div></section>
+
+<section id="sintesi"><div class="wrap">
+ <div class="eyebrow">1 · In una pagina</div>
+ <h2 class="rv">Il progetto in <span class="gt">sei numeri.</span></h2>
+ <p class="lead rv">Tutte le cifre sono stime da confermare insieme; i dettagli sono nella relazione tecnica e nel piano dei costi.</p>
+ <div class="grid g3" style="margin-top:44px">
+  <div class="card rv"><div class="num gt"><span data-c="537009.6" data-d="2">537.009,60</span> €</div><div class="cap">costo del progetto</div></div>
+  <div class="card rv"><div class="num gt"><span data-c="322205.76" data-d="2">322.205,76</span> €</div><div class="cap">contributo della Provincia (60%)</div></div>
+  <div class="card rv"><div class="num"><span data-c="22" data-d="0">22</span> <small>mesi</small></div><div class="cap">dal 1° febbraio 2027 al 30 novembre 2028</div></div>
+  <div class="card rv"><div class="num"><span data-c="9" data-d="0">9</span> <small>pacchetti</small></div><div class="cap">di lavoro, dal coordinamento al pilota</div></div>
+  <div class="card rv"><div class="num"><span data-c="7" data-d="0">7</span> <small>rilasci</small></div><div class="cap">uno ogni tre mesi, provati con pratiche vere</div></div>
+  <div class="card rv"><div class="num"><span data-c="565" data-d="0">565</span> <small>giornate</small></div><div class="cap">delle vostre 10 persone in 22 mesi</div></div>
+ </div>
+ <div class="grid g2" style="margin-top:18px">
+  <div class="card rv"><span class="tag">Che cosa</span><h3>Le regole diventano dati</h3><p>Una piattaforma bilingue: dagli accordi territoriali il sistema compone il contratto, lo <b>verifica in anticipo per l’attestazione</b> (testo parola per parola, canone, immobile e superfici), lo porta al responsabile della zona giusta, prepara la registrazione all’Agenzia delle Entrate e presidia le scadenze. Ci si arriva anche dal sito: proprietari e inquilini hanno un accesso loro.</p></div>
+  <div class="card rv"><span class="tag">Perché è ricerca</span><h3>Nessuno strumento lo fa oggi</h3><p>Nessuno strumento verifica un contratto contro la <b>versione giusta dell’accordo</b>, parola per parola e in due lingue. Quanto sia affidabile si scopre solo misurandolo su casi veri: per questo è sviluppo sperimentale.</p></div>
+  <div class="card rv"><span class="tag">Chi</span><h3>Due agenzie, un fornitore</h3><p><b>Immobilien Niederkofler</b> (capofila) e <b>Arquin Real Estate</b> (partner), in cooperazione effettiva, con dieci persone delle agenzie. <b>Neeedaverse S.r.l.</b> come fornitore dello sviluppo; un avvocato e un test di sicurezza indipendente.</p></div>
+  <div class="card rv"><span class="tag">Che cosa ottenete</span><h3>Meno tempo, meno errori</h3><p>Meno tempo per pratica, nessun dato ribattuto, scadenze presidiate, il controllo per l’attestazione più rapido e sicuro, un servizio nuovo per i clienti. Il progetto prosegue lo studio di fattibilità di Immobilien Niederkofler, che ha già dato il «GO».</p></div>
+ </div>
+
+ <div class="card rv" style="margin-top:18px;padding:40px">
+  <span class="tag">Che cosa cambia in una pratica</span>
+  <div class="ba"><div><div class="cap" style="margin:0 0 6px">oggi</div><div class="big">4–6 ore</div></div>
+   <svg width="64" height="24" viewBox="0 0 64 24"><defs><linearGradient id="ag"><stop offset="0" stop-color="#F9A03F"/><stop offset="1" stop-color="#8E8FE8"/></linearGradient></defs><path d="M2 12h56m-10-9l10 9-10 9" stroke="url(#ag)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div><div class="cap" style="margin:0 0 6px">obiettivo dello studio di fattibilità</div><div class="big gt">circa 2 ore</div></div></div>
+  <div class="grid g3" style="margin-top:34px">
+   <div><h3 class="o" style="font-size:20px">Ogni dato, una volta</h3><p style="color:var(--mu);font-size:15.5px">Nessun dato ribattuto da una scheda all’altra.</p></div>
+   <div><h3 class="o" style="font-size:20px">Verifica prima dell’attestazione</h3><p style="color:var(--mu);font-size:15.5px">Il controllo si fa prima, non dopo.</p></div>
+   <div><h3 class="o" style="font-size:20px">Scadenze presidiate</h3><p style="color:var(--mu);font-size:15.5px">Obiettivo: presidio al 100% per agenzia, proprietario e inquilino.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="percorso"><div class="wrap">
+ <div class="eyebrow">2 · Il percorso</div>
+ <h2 class="rv">Nel 2027 la pratica. <span class="gt">Nel 2028 il portale.</span></h2>
+ <p class="lead rv">Sette rilasci, uno ogni tre mesi. Ognuno si usa nelle due agenzie con le pratiche e i clienti veri e si misura prima del successivo. Ogni punto che lampeggia è un rilascio da aprire: vedi che cosa usate, chi lo usa e che cosa si misura.</p>
+ <div class="card rv" style="margin-top:40px;padding:34px 34px 30px">
+  <div class="bar"><div class="t" style="left:0;width:calc(50% - 4px);background:linear-gradient(90deg,#F9A03F,#F45FA8)"></div><div class="t" style="left:calc(50% + 4px);width:calc(50% - 4px);background:linear-gradient(90deg,#F45FA8,#8E8FE8)"></div>
+   <div class="y" style="left:0">2027<small>tutta la pratica dell’agenzia</small></div><div class="y" style="left:calc(50% + 4px)">2028<small>portale per proprietari e inquilini</small></div></div>
+  <div class="hint" id="hint"><svg width="22" height="14" viewBox="0 0 22 14"><path d="M1 7h18m-6-6l6 6-6 6" stroke="#F45FA8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b style="font-weight:500">Clicca un rilascio</b> <em>· visti <span id="rseen">0</span> di 7</em></span></div>
+  <div class="dots" id="dots"></div>
+  <div id="rdet" style="margin-top:24px;border-top:1px solid var(--ln);padding-top:26px"></div>
+ </div>
+ <div class="note rv">Le date sono obiettivi di lavoro; condizioni e prezzi di vendita si decidono insieme, rilascio per rilascio. Prima di iniziare a usare un rilascio si annota il valore di partenza, per poter dire quanto è migliorato.</div>
+ <h3 class="o rv" style="margin-top:56px;font-size:22px">Restano fuori (non sono ricerca o non sono ammessi)</h3>
+ <div class="out-l rv"><span>pagamenti online</span><span>abbonamenti e fatturazione</span><span>app da installare</span><span>WhatsApp</span><span>firma digitale del contratto</span><span>CRM</span><span>marketing</span><span>lavoro dell’APE come organizzazione (soci, quote, tariffe, sito)</span></div>
+ <p class="hn">Le ore spese per rilasciare attestazioni non entrano mai nel progetto.</p>
+</div></section>
+
+<section id="pacchetti" class="lt"><div class="wrap">
+ <div class="eyebrow">3 · Che cosa si costruisce</div>
+ <h2 class="rv">Nove pacchetti, <span class="gt">ciascuno con una guida.</span></h2>
+ <p class="lead rv">Ogni pacchetto ha un’agenzia che lo guida e un periodo preciso. Il calendario della variante B porta entro febbraio 2028 tutto il lavoro dell’agenzia; poi il portale e il pilota con i clienti.</p>
+ <div class="card gantt rv" style="margin-top:40px;padding:26px 28px"><div class="gm">
+  <div class="gh"><span></span><div class="gy"><span>2027 (feb–dic)</span><span>2028 (gen–nov)</span></div><span style="text-align:right">guida</span></div>
+  <div id="gr"></div></div></div>
+ <div class="card rv" style="margin-top:18px"><div class="wp-d" id="wpd"></div></div>
+</div></section>
+
+<section id="persone"><div class="wrap">
+ <div class="eyebrow">4 · Le vostre persone</div>
+ <h2 class="rv">Chi fa cosa, <span class="gt">giornata per giornata.</span></h2>
+ <p class="lead rv">Il vero impegno è il tempo delle vostre persone. Ognuna ha una scheda con le giornate per pacchetto e le regole del foglio ore: le ore si scrivono dal primo giorno e si firmano ogni mese; <b>senza foglio ore non valgono.</b></p>
+ <div class="grid g2" style="margin-top:44px">
+  <div class="card rv"><span class="tag">Immobilien Niederkofler · capofila</span><div class="num">268 <small>giornate</small></div><div class="cap">circa 2 giornate al mese a persona</div><div class="pp" id="ppn" style="margin-top:26px"></div></div>
+  <div class="card rv"><span class="tag">Arquin Real Estate · partner</span><div class="num">297 <small>giornate</small></div><div class="cap">circa 4 giornate al mese per Laura, Cristina e Denise</div><div class="pp" id="ppa" style="margin-top:26px"></div></div>
+ </div>
+</div></section>
+
+<section id="costi"><div class="wrap">
+ <div class="eyebrow">5 · Quanto costa e quanto rientra</div>
+ <h2 class="rv">Il costo vero: <span class="gt">circa 24.700 € di cassa.</span></h2>
+ <p class="lead rv">Il personale non è un’uscita in più (sono stipendi che pagate già), ma il contributo copre anche quello: per questo il costo netto di cassa è basso. Scegli un’agenzia per vedere i suoi numeri.</p>
+ <div class="tabs rv" id="tabs"><button data-k="n" class="on">Immobilien Niederkofler</button><button data-k="a">Arquin Real Estate</button><button data-k="t">Totale</button></div>
+ <div class="card tw rv" style="padding:14px 26px 22px"><table id="ct"></table></div>
+ <div class="note rv"><b>Il riequilibrio dello studio di fattibilità.</b> Lo studio lo ha pagato tutto Immobilien Niederkofler, ma il progetto è nato insieme. Per riequilibrare, nel R&amp;S Arquin paga a Neeedaverse <b>54 giornate in più (38.880 €)</b>: sommando studio e R&amp;S, ciascuna agenzia paga ai fornitori circa 176.500 €. Per restare dentro le regole (costi esterni sotto il 70%), Arquin mette anche <b>86 giornate in più</b> delle sue persone. Va confermato da Philipp all’incontro. Se Arquin non può fare quelle giornate, l’alternativa è lasciare la divisione come prima e scrivere il riequilibrio nell’accordo integrativo fra le due agenzie.</div>
+</div></section>
+
+<section id="liquidita" class="lt"><div class="wrap">
+ <div class="eyebrow">6 · Quando si paga, quando arriva il contributo</div>
+ <h2 class="rv">Si paga prima, <span class="gt">il contributo arriva dopo.</span></h2>
+ <p class="lead rv">Neeedaverse fattura ogni mese, a lavoro fatto, a ciascuna agenzia la sua quota: nessun anticipo, pagamento a 30 giorni. Ogni spesa va pagata prima di essere rendicontata e le fatture riportano il CUP del progetto. Il contributo arriva <b>una volta l’anno</b>, dopo il rendiconto. I tempi della Provincia non sono pubblicati.</p>
+ <div class="grid g3" style="margin-top:44px">
+  <div class="card rv"><span class="tag">Rata media mensile (IVA esclusa)</span><div class="num">≈ 6.250 €</div><div class="cap">Niederkofler</div><div class="num" style="margin-top:16px">≈ 8.020 €</div><div class="cap">Arquin · più alta tra maggio 2027 e febbraio 2028 (punta ad agosto 2027)</div></div>
+  <div class="card rv"><span class="tag">Contributo per il 2027 · stimato luglio 2028</span><div class="num gt">≈ 207.150 €</div><div class="cap">Niederkofler 93.640 € · Arquin 113.500 €</div></div>
+  <div class="card rv"><span class="tag">Contributo per il 2028 · stimato luglio 2029</span><div class="num gt">≈ 115.060 €</div><div class="cap">il saldo del contributo, dopo il rendiconto finale</div></div>
+ </div>
+ <div class="card rv" style="margin-top:18px;padding:34px 34px 30px">
+  <span class="tag">Con la variante B, i costi per anno</span>
+  <div class="split"><div style="background:linear-gradient(90deg,#F9A03F,#F45FA8);color:#10101a"><b>345.240 €</b>2027 · circa due terzi</div><div style="background:linear-gradient(90deg,#F45FA8,#8E8FE8);color:#10101a"><b>191.770 €</b>2028 · un terzo</div></div>
+  <div class="mt" id="mt">
+   <div class="axis"></div>
+   <div class="ev" style="left:8%"><i></i><b>Feb 2027</b><span>parte il progetto; le fatture mensili si pagano a 30 giorni</span></div>
+   <div class="ev" style="left:36%"><i style="background:var(--o)"></i><b>Giu 2028</b><span>momento più pesante: ≈ 133.000 € (Niederkofler) e ≈ 166.600 € (Arquin) pagati e non ancora recuperati</span></div>
+   <div class="ev" style="left:64%"><i style="background:var(--p)"></i><b>Lug 2028</b><span>arriva il contributo 2027 (≈ 207.150 €)</span></div>
+   <div class="ev" style="left:90%"><i style="background:var(--v)"></i><b>Lug 2029</b><span>arriva il contributo 2028 (≈ 115.060 €)</span></div>
+   <div class="yrs"><span>2027</span><span>2028</span><span>2029</span></div><div class="mtx" style="min-height:120px"></div>
+  </div>
+  <div class="mtm grid" style="display:none">
+   <p><b>Feb 2027</b> · parte il progetto.</p><p><b>Giu 2028</b> · momento più pesante: ≈ 133.000 € (Niederkofler) e ≈ 166.600 € (Arquin) pagati e non ancora recuperati.</p><p><b>Lug 2028</b> · arriva il contributo 2027.</p><p><b>Lug 2029</b> · arriva il contributo 2028.</p>
+  </div>
+ </div>
+ <div class="note rv"><b>Da prevedere nella liquidità:</b> fino a circa 167.000 € da anticipare prima del primo contributo (IVA esclusa). L’IVA si anticipa e si recupera come sempre.</div>
+</div></section>
+
+<section id="risultati"><div class="wrap">
+ <div class="eyebrow">7 · Di chi sono i risultati</div>
+ <h2 class="rv">Delle agenzie <span class="gt">che li pagano.</span></h2>
+ <div class="grid g2" style="margin-top:34px">
+  <div class="card rv"><h3>Oggi</h3><p>Quello che Neeedaverse sviluppa è delle agenzie che lo pagano ed è risultato del progetto. Fino alla fine del progetto ciascuna agenzia usa i risultati per la propria attività e <b>nessuna li dà a terzi senza il consenso dell’altra.</b></p></div>
+  <div class="card rv"><h3>A fine progetto</h3><p>Di chi sarà, in che parte e come si potrà offrire ad altri (per esempio ad altre associazioni) si decide con un <b>accordo integrativo fra le due agenzie</b>, sulla base di un rapporto di valorizzazione.</p></div>
+ </div>
+</div></section>
+
+<section id="rischi"><div class="wrap">
+ <div class="eyebrow">8 · I rischi da conoscere</div>
+ <h2 class="rv">Che cosa può andare storto, <span class="gt">e come lo evitiamo.</span></h2>
+ <div class="card rv" style="margin-top:34px;padding:10px 34px" id="rk"></div>
+</div></section>
+
+<section id="domanda" class="lt"><div class="wrap">
+ <div class="eyebrow">9 · Che cosa serve da voi per la domanda</div>
+ <h2 class="rv">Da ciascuna agenzia, <span class="gt">al più presto.</span></h2>
+ <p class="lead rv">Il 17/12/2026 incontriamo il consulente. Spunta ciò che è già pronto: il segno resta solo su questo schermo.</p>
+ <div class="grid g2" style="margin-top:40px">
+  <div class="card rv ck"><h3 class="o" style="margin-bottom:6px">Dati societari</h3>
+   <label><input type="checkbox"><span>ragione sociale esatta, sede, codice fiscale e P.IVA, ATECO, PEC, IBAN</span></label>
+   <label><input type="checkbox"><span>numero di addetti, fatturato e totale di bilancio degli ultimi due esercizi (servono per dire se siete piccole imprese: da questo dipende il 60%)</span></label>
+   <label><input type="checkbox"><span>legale rappresentante: nome, data e luogo di nascita, codice fiscale, residenza</span></label></div>
+  <div class="card rv ck"><h3 class="o" style="margin-bottom:6px">Dichiarazioni allegate alla domanda</h3>
+   <label><input type="checkbox"><span>l’impresa non è «in difficoltà» e non ha aiuti illegali da restituire</span></label>
+   <label><input type="checkbox"><span>imprese collegate o associate (quote sopra il 25%) e titolare effettivo (antiriciclaggio)</span></label>
+   <label><input type="checkbox"><span>risultati degli ultimi due esercizi: utile o perdita, export, persone e spese in R&amp;S</span></label></div>
+  <div class="card rv ck"><h3 class="o" style="margin-bottom:6px">Persone e impegno</h3>
+   <label><input type="checkbox"><span>Philipp: è amministratore delegato? Diventerà socio, e con quale quota, prima della domanda?</span></label>
+   <label><input type="checkbox"><span>conferma delle persone e delle giornate della tabella del punto 4</span></label>
+   <label><input type="checkbox"><span>un impegno scritto a sostenere il progetto (anche via e-mail)</span></label></div>
+  <div class="card rv" style="display:flex;flex-direction:column;justify-content:center"><span class="tag">Avanzamento</span><div class="num gt" id="pc">0 / 9</div><div class="prog"><i id="pb"></i></div><div class="cap">voci pronte</div></div>
+ </div>
+</div></section>
+
+<section id="decisioni"><div class="wrap">
+ <div class="eyebrow">10 · Le decisioni da prendere all’incontro</div>
+ <h2 class="rv">Otto decisioni, <span class="gt">poi si parte.</span></h2>
+ <p class="lead rv">Servono per presentare la domanda alla Provincia. La data si definisce con il consulente. Scegli un’opzione per ciascuna: in basso si forma il riepilogo da copiare.</p>
+ <div style="margin-top:34px" id="dc"></div>
+</div></section>
+
+<footer><div class="wrap">
+ <div><img src="assets/logo-neeedaverse.png" alt="Neeedaverse"><div>Neeedaverse S.r.l. · Via Luigi Negrelli 9, 39100 Bolzano (BZ)<br>P.IVA 03323370217 · Capitale sociale 10.000 € i.v.</div></div>
+ <div>Bozza del 14/12/2026 per l’incontro del 15/12, preparata da Neeedaverse S.r.l. per Benedict Niederkofler (Immobilien Niederkofler S.r.l.) e Philipp Arquin (Arquin Real Estate S.r.l.). Variante B, da valutare. Tutte le cifre sono stime da confermare insieme.</div>
+</div></footer>
+<div id="dbar" role="status"><span>Scelte fatte <b><span id="dn">0</span>/8</b></span><button id="dcopy">Copia riepilogo</button></div>
+<div id="rec"><div><h3 class="o" style="font-size:24px">Riepilogo delle decisioni</h3><p style="color:var(--mu);font-size:15.5px;margin-top:6px">Il testo è selezionato: copialo e incollalo dove ti serve.</p><textarea id="rta" readonly></textarea><button id="rclose">Chiudi</button></div></div>
+
+<script src="assets/gsap.min.js"></script><script src="assets/ScrollTrigger.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const fmt=v=>{const p=v.toFixed(2).split('.');return p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.')+','+p[1]+' €';};
+/* releases */
+const REL=[
+ ['apr 2027','Contratto guidato','il contratto passo per passo, in italiano e tedesco, per il primo accordo','chi scrive i contratti nelle agenzie','tempo per scrivere un contratto; errori da correggere','Contratto guidato: ad agenzie e commercialisti'],
+ ['lug 2027','Anagrafica e documenti','anagrafica unica e lettura dei documenti','chi apre le pratiche in agenzia','quante volte si ribatte lo stesso dato; dati letti correttamente dai documenti','Pratica senza ricopiare: ad agenzie e amministratori di immobili'],
+ ['ott 2027','Tutti gli accordi e la verifica','tutti gli accordi, il canone zona per zona e il controllo del contratto prima dell’attestazione','agenti e collaboratori, per ogni comune','comuni coperti; calcoli del canone corretti; difformità trovate rispetto a una persona esperta','Contratto, canone e verifica per tutta la provincia: ad agenzie, commercialisti e associazioni'],
+ ['gen 2028','Pratica completa','attestazione digitale, registrazione e comunicazioni dell’agenzia','le agenzie e il responsabile di zona che firma','giorni dalla richiesta all’attestazione; registrazioni senza dati ribattuti','La pratica completa dell’agenzia: ad agenzie e a chi rilascia le attestazioni'],
+ ['apr 2028','Portale del proprietario','il portale del proprietario: contratti, documenti, scadenze','i proprietari, con la loro agenzia','proprietari che entrano nel portale; richieste e telefonate in meno','Portale del proprietario: servizio delle agenzie ai loro clienti'],
+ ['lug 2028','Inquilini e scadenze','l’accesso degli inquilini e le scadenze per tutti','inquilini, proprietari e agenzie','scadenze presidiate; comunicazioni arrivate alla persona giusta','Inquilini e scadenze: servizio ai clienti, anche a pagamento'],
+ ['ott 2028','Piattaforma completa','la piattaforma completa','agenzie, chi attesta, proprietari e inquilini','pratiche seguite dall’inizio alla fine nella piattaforma','Piattaforma completa su licenza: ad agenzie e associazioni']];
+const mIdx=[2,5,8,11,14,17,20];
+$('#dots').innerHTML='<div class="dtrack"></div><div class="dfill" id="dfill"></div>'+REL.map((r,i)=>`<button class="dot${i==0?' on':''}" data-i="${i}" aria-label="Rilascio ${i+1}, ${r[0]}: ${r[1]}" style="left:${(mIdx[i]+.5)/22*100}%;--k:${i}"><i></i><b>${i+1}</b><span>${r[0].replace(' 20',' ’')}</span></button>`).join('');
+let cur=0;const seen=new Set();
+function showRel(i,user){cur=i;const r=REL[i];if(user)seen.add(i);$$('.dot').forEach((d,k)=>{d.classList.toggle('on',k==i);d.classList.toggle('seen',seen.has(k)&&k!=i);});
+ $('#dfill').style.width=`calc((${mIdx[i]-2}/18)*(100% - ${(2.5/22*100)}% - ${(100-20.5/22*100)}%))`;
+ $('#rseen').textContent=seen.size;if(seen.size>0)$('#hint').style.opacity=.55;
+ $('#rdet').innerHTML=`<div class="rtop"><div class="rdh"><span class="gt">Rilascio ${i+1}</span> · ${r[0]} · ${r[1]}</div><div class="rnav"><button id="rp" aria-label="Rilascio precedente" ${i==0?'disabled':''}>‹</button><button id="rn" aria-label="Rilascio successivo" ${i==6?'disabled':''}>›</button></div></div><div class="rd"><div><h4>Che cosa usate</h4><p>${r[2]}</p></div><div><h4>Chi lo usa</h4><p>${r[3]}</p></div><div><h4>Che cosa si misura</h4><p>${r[4]}</p></div><div><h4>Che cosa si vende, e a chi</h4><p>${r[5]}</p></div></div>`;
+ gsap.fromTo('#rdet .rd div',{opacity:0,y:14},{opacity:1,y:0,duration:.4,stagger:.06});$('#rp').onclick=()=>showRel(cur-1,1);$('#rn').onclick=()=>showRel(cur+1,1);}
+$$('.dot').forEach(d=>d.onclick=()=>showRel(+d.dataset.i,1)); showRel(0);
+$('#dots').addEventListener('keydown',e=>{if(e.key=='ArrowRight'&&cur<6){showRel(cur+1,1);$$('.dot')[cur].focus();}if(e.key=='ArrowLeft'&&cur>0){showRel(cur-1,1);$$('.dot')[cur].focus();}});
+/* work packages */
+const WP=[['WP0','Coordinamento, protezione dei dati e regole sull’AI, rendiconti, valorizzazione dei risultati',0,21,'feb 2027 – nov 2028','Niederkofler'],
+['WP1','Le regole come dati: accordi, contratti tipo IT/DE, canone provinciale, regole fiscali; ad aprile il primo contratto guidato',0,6,'feb – ago 2027','Arquin'],
+['WP2','Base comune: dati separati per ente, anagrafica unica, lettura dei documenti, privacy, contratti già in corso',0,7,'feb – set 2027','Niederkofler'],
+['WP3','Il contratto composto dalle regole (anche commerciale e garage) e i documenti accessori',2,10,'apr – dic 2027','Niederkofler'],
+['WP4','La verifica per l’attestazione: testo, canone, immobile e superfici',3,12,'mag 2027 – feb 2028','Arquin'],
+['WP5','L’area dell’associazione: cartelle, sblocco motivato, firma, archivio, revoca, avvisi',6,12,'ago 2027 – feb 2028','Arquin'],
+['WP6','Il sito e il portale di proprietario e inquilino, i ruoli, stati e compiti, gli automatismi e le scadenze',10,20,'dic 2027 – ott 2028','Niederkofler'],
+['WP7','La registrazione all’Agenzia delle Entrate, le ricevute, l’F24 e l’IMI',6,12,'ago 2027 – feb 2028','Niederkofler'],
+['WP8','Il pilota in due tempi (prima interno, poi con i clienti), la misura, la chiusura',11,21,'gen – nov 2028','tutte e due']];
+const gcol=g=>g=='Arquin'?'linear-gradient(90deg,#F45FA8,#8E8FE8)':g=='Niederkofler'?'linear-gradient(90deg,#F9A03F,#F45FA8)':'linear-gradient(90deg,#F9A03F,#8E8FE8)';
+$('#gr').innerHTML=WP.map(w=>`<div class="gr" data-w="${w[0]}" title="${w[0]}: ${w[1].replace(/"/g,'')}"><span class="w">${w[0]}</span><div class="tr"><div class="fl" style="left:${w[2]/22*100}%;width:${(w[3]-w[2]+1)/22*100}%;background:${gcol(w[5])}">${w[4]}</div></div><span class="gd">${w[5]}</span></div>`).join('');
+$('#wpd').innerHTML=WP.map(w=>`<div class="wpl" data-w="${w[0]}"><span class="w gt">${w[0]}</span><p>${w[1]}</p></div>`).join('');
+/* people */
+const PN=[['Benedict',56,'comitato, revisione legale dei testi, regole della zona, giudizio esperto, pilota a Brunico'],['Octavia',54,'contratto composto dalle regole, documenti accessori, portale, pilota a Bolzano'],['Lukas',48,'casi dei contratti di Brunico, contratti già in corso, collaudi, pilota'],['Sara',44,'registrazioni reali, ricevute, F24 e IMI, stati e compiti'],['Fabian',36,'registrazioni e adempimenti, collaudi, pilota a Brunico'],['Nora',30,'foglio ore e documenti del progetto, anonimizzazione, sportello']];
+const PA=[['Philipp',18,'comitato, accordi, giudizio sulle attestazioni, pilota a Merano'],['Laura',101,'accordi e contratti tipo IT/DE, insieme di prova e misura della verifica, pilota'],['Cristina',90,'casi di calcolo, etichettatura, registrazioni di Merano, collaudi, pilota'],['Denise',88,'anonimizzazione, contratti già in corso di Merano, area dell’associazione, portale']];
+const pr=(a,c)=>a.map(p=>`<div class="pr"><div class="nm">${p[0]}<small>${p[2]}</small></div><div class="bd"><i style="width:${p[1]/101*100}%;background:${c}"></i></div><div class="gg">${p[1]}</div></div>`).join('');
+$('#ppn').innerHTML=pr(PN,'linear-gradient(90deg,#F9A03F,#F45FA8)');$('#ppa').innerHTML=pr(PA,'linear-gradient(90deg,#F45FA8,#8E8FE8)');
+/* costs */
+const C={n:{l:'Immobilien Niederkofler',rows:[['Personale interno (tariffe fisse della Provincia)',81296],['Spese generali forfettarie (20% del personale)',16259.2],['Forniture del progetto (cloud UE, AI, firma e SMS), comprate da voi',8724.51],['Neeedaverse S.r.l. (720 €/giornata) · 191 giornate',137520],['Consulenze (avvocato, test di sicurezza)',8211.31]],tot:252011.02,con:151206.61,cash:154455.82,net:'≈ 3.249 €'},
+ a:{l:'Arquin Real Estate',rows:[['Personale interno (tariffe fisse della Provincia)',77112],['Spese generali forfettarie (20% del personale)',15422.4],['Forniture del progetto (cloud UE, AI, firma e SMS), comprate da voi',8275.49],['Neeedaverse S.r.l. (720 €/giornata) · 245 giornate',176400],['Consulenze (avvocato, test di sicurezza)',7788.69]],tot:284998.58,con:170999.15,cash:192464.18,net:'≈ 21.465 €'},
+ t:{l:'Totale',rows:[['Personale interno (tariffe fisse della Provincia)',158408],['Spese generali forfettarie (20% del personale)',31681.6],['Forniture del progetto (cloud UE, AI, firma e SMS), comprate da voi',17000],['Neeedaverse S.r.l. (720 €/giornata) · 436 giornate',313920],['Consulenze (avvocato, test di sicurezza)',16000]],tot:537009.6,con:322205.76,cash:346920,net:'≈ 24.714 €'}};
+function showCost(k){const c=C[k];$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.k==k));
+ $('#ct').innerHTML=`<tr><th>${c.l}</th><th class="r">Importo</th></tr>`+c.rows.map(r=>`<tr><td>${r[0]}</td><td class="r">${fmt(r[1])}</td></tr>`).join('')+`<tr class="tot"><td>Totale costi del progetto</td><td class="r">${fmt(c.tot)}</td></tr><tr class="tot hl"><td>Contributo della Provincia (60%)</td><td class="r">${fmt(c.con)}</td></tr><tr><td>Uscite di cassa (Neeedaverse, consulenze, forniture), IVA esclusa</td><td class="r">${fmt(c.cash)}</td></tr><tr class="tot hl"><td>Costo netto di cassa (uscite meno contributo)</td><td class="r"><span class="gt" style="font-family:Outfit;font-weight:700;font-size:21px">${c.net}</span></td></tr>`;}
+$$('#tabs button').forEach(b=>b.onclick=()=>showCost(b.dataset.k));showCost('n');
+/* risks */
+const RK=[['Si spende meno dell’approvato','il contributo cala in proporzione; sotto il 50% si perde tutto e si restituisce','budget sul lavoro vero; avanzamento controllato ogni mese'],
+['Le giornate delle persone non vengono fatte','sopra un calo del 24% delle giornate di Arquin, i costi esterni superano il 70% e vengono tagliati','persone nominate per pacchetto; foglio ore dal primo giorno'],
+['Il calendario per anno è vincolante','il lavoro del 2027 che slitta non si recupera nel 2028','nel 2027 cade il grosso del lavoro: Neeedaverse lavora con un team liquido che si allarga nei mesi di picco; controllo mensile'],
+['Le ore di Philipp','contano solo se è amministratore delegato o socio con almeno il 15%','poche giornate per prudenza; verifica del consulente'],
+['Le categorie di Laura, Cristina e Denise','a 176 € invece di 248, Arquin supererebbe il 70%','attività tecniche e operative documentate; verifica del consulente'],
+['Un contratto firmato prima della domanda','il progetto risulta già iniziato: niente contributo','nessun incarico prima della domanda; prima solo preventivi'],
+['Liquidità','fino a ≈ 167.000 € da anticipare prima del primo contributo','fatture mensili; impegno scritto sull’investimento']];
+$('#rk').innerHTML=RK.map(r=>`<div class="rk"><h4>${r[0]}</h4><p><small>Che cosa succede</small>${r[1]}</p><p><small>Come lo evitiamo</small>${r[2]}</p></div>`).join('');
+/* decisions */
+const DC=[['Il perimetro','Tutte le funzioni dei nove pacchetti, o lo scenario ridotto (senza portale e registrazione: 399.829 €, contributo 239.897 €)?',['Nove pacchetti','Scenario ridotto']],
+['Il riequilibrio dello studio','Arquin paga 54 giornate di Neeedaverse in più e mette 86 giornate delle sue persone in più. Sì, oppure riequilibrio nell’accordo integrativo?',['Sì, nel R&S','Nell’accordo integrativo']],
+['Persone e giornate di ciascuna agenzia','Conferma della tabella del punto 4.',['Confermate','Da modificare']],
+['Il comitato di coordinamento','Due rappresentanti per parte, ogni mese nei primi sei mesi. Responsabili scientifici proposti: <b>Benedict</b> per il capofila, <b>Laura</b> per il partner.',['Confermato','Da modificare']],
+['La proprietà dei risultati','Decisa a fine progetto (punto 7).',['Confermato','Da rivedere']],
+['Brunico','Diventerà sede che attesta? Cambia come si descrive il doppio ruolo nel progetto.',['Sì','No']],
+['Chi firma e quando','L’accordo di cooperazione (prima o dopo la domanda, lo consiglia il consulente) e, solo dopo la domanda, il contratto con Neeedaverse.',['Prima della domanda','Dopo la domanda']],
+['La variante B','Nel 2027 tutta la pratica dell’agenzia, nel 2028 la piattaforma per proprietari e inquilini. Costi e contributo totali uguali; nel momento più pesante (giugno 2028) circa <b>6.200 € in più da anticipare per Niederkofler e 8.000 € per Arquin</b>; più lavoro delle vostre persone nel 2027.',['Variante B approvata','Da rivedere']]];
+$('#dc').innerHTML=DC.map((d,i)=>`<div class="dc rv"><div class="n gt">${i+1}</div><div><h3>${d[0]}</h3><p>${d[1]}</p><div class="opt">${d[2].map(o=>`<button aria-pressed="false" data-d="${i}">${o}</button>`).join('')}</div></div></div>`).join('');
+/* decisions recap */
+const pick={};
+function dbar(){const n=Object.keys(pick).length;$('#dn').textContent=n;}
+document.addEventListener('click',e=>{const b=e.target.closest('.opt button');if(!b)return;const d=b.dataset.d,was=b.getAttribute('aria-pressed')=='true';b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));if(was)delete pick[d];else{b.setAttribute('aria-pressed','true');pick[d]=b.textContent;}dbar();});
+function recap(){return 'Takta · decisioni dell’incontro (variante B, bozza del 14/12/2026)\n\n'+DC.map((d,i)=>`${i+1}. ${d[0]}: ${pick[i]||'da decidere'}`).join('\n')+'\n\nCifre stimate da confermare insieme.';}
+$('#dcopy').onclick=async()=>{const t=recap();try{await navigator.clipboard.writeText(t);$('#dcopy').textContent='Copiato ✓';setTimeout(()=>$('#dcopy').textContent='Copia riepilogo',1800);}catch(_){$('#rta').value=t;$('#rec').classList.add('show');$('#rta').select();}};
+$('#rclose').onclick=()=>$('#rec').classList.remove('show');
+/* checklist */
+function ck(){const a=$$('.ck input'),n=a.filter(x=>x.checked).length;$('#pc').textContent=n+' / '+a.length;$('#pb').style.width=(n/a.length*100)+'%';}
+$$('.ck input').forEach(i=>i.onchange=ck);ck();
+/* animations */
+gsap.registerPlugin(ScrollTrigger);
+$$('.rv:not(.hero .rv)').forEach(e=>gsap.to(e,{opacity:1,y:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 88%'}}));
+gsap.fromTo('.hero .rv',{opacity:0,y:50},{opacity:1,y:0,duration:1,stagger:.14,ease:'power3.out',delay:.15});
+$$('.fl').forEach(e=>gsap.to(e,{scaleX:1,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 92%'}}));
+$$('.pr .bd i').forEach(e=>gsap.to(e,{scaleX:1,duration:1,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 94%'}}));
+/* depth: hero panels follow the pointer */
+const art=$('#art');
+if(art&&matchMedia('(pointer:fine)').matches){addEventListener('mousemove',e=>{const x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);$$('#art .pl').forEach(p=>{const d=+p.dataset.d;gsap.to(p,{x:-x*30*d,y:-y*22*d,duration:.8,ease:'power2.out'});});});}
+gsap.to('#art .pl',{y:'+=14',duration:3,ease:'sine.inOut',yoyo:true,repeat:-1,stagger:.4});
+/* tilt on cards */
+if(matchMedia('(pointer:fine)').matches)$$('.card').forEach(c=>{c.addEventListener('mousemove',e=>{if(c.classList.contains('tw')||c.classList.contains('gantt'))return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${-y*3}deg) rotateY(${x*3}deg)`});c.addEventListener('mouseleave',()=>c.style.transform='');});
+/* extras */
+ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{$('#sp').style.transform='scaleX('+s.progress+')';}});
+ScrollTrigger.create({trigger:'#decisioni',start:'top 70%',end:'bottom bottom',onToggle:s=>$('#dbar').classList.toggle('show',s.isActive)});
+$$('[data-c]').forEach(e=>{const v=+e.dataset.c,d=+e.dataset.d,o={x:0};e.textContent=d?'0,00':'0';ScrollTrigger.create({trigger:e,start:'top 92%',once:true,onEnter:()=>gsap.to(o,{x:v,duration:1.6,ease:'power2.out',onUpdate:()=>{const p=o.x.toFixed(d).split('.');e.textContent=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.')+(d?','+p[1]:'');}})});});
+$$('.gr').forEach(r=>{const f=on=>{const w=$('.wpl[data-w="'+r.dataset.w+'"]');if(w)w.classList.toggle('hl',on);r.classList.toggle('hl',on);};r.onmouseenter=()=>f(1);r.onmouseleave=()=>f(0);});
+$$('.wpl').forEach(w=>{const f=on=>{const r=$('.gr[data-w="'+w.dataset.w+'"]');if(r)r.classList.toggle('hl',on);w.classList.toggle('hl',on);};w.onmouseenter=()=>f(1);w.onmouseleave=()=>f(0);});
+/* active nav */
+const ids=$$('#menu a').map(a=>a.getAttribute('href'));
+ids.forEach(id=>ScrollTrigger.create({trigger:id,start:'top 50%',end:'bottom 50%',onToggle:s=>{if(s.isActive)$$('#menu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==id));}}));
+</script>
+</body></html>
