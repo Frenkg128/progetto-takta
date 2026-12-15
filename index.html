@@ -100,7 +100,7 @@ h2{font-size:clamp(36px,5.2vw,60px);line-height:1.04;letter-spacing:-1.6px;font-
 .tag{display:inline-block;font-size:13.5px;color:var(--mu);margin-bottom:12px}
 .ba{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;margin-top:30px}
 .ba .big{font-family:Outfit;font-weight:700;font-size:clamp(40px,6vw,76px);letter-spacing:-2px;line-height:1}
-@media(max-width:700px){.ba{grid-template-columns:1fr}.ba svg{transform:rotate(90deg);justify-self:center}}
+@media(max-width:700px){.ba{grid-template-columns:1fr}.ba{gap:2px;margin-top:18px}.ba svg{display:none}.ba>div+svg+div{border-top:1px solid var(--ln);padding-top:16px;margin-top:16px}.ba .big{font-size:44px;letter-spacing:-1.5px}}
 /* roadmap */
 .rm{display:grid;grid-template-columns:1fr;gap:18px}
 .bar{position:relative;height:100px;margin:10px 0 6px}
@@ -483,7 +483,7 @@ gsap.to('#art .pl',{y:'+=14',duration:3,ease:'sine.inOut',yoyo:true,repeat:-1,st
 if(matchMedia('(pointer:fine)').matches)$$('.card').forEach(c=>{c.addEventListener('mousemove',e=>{if(c.classList.contains('tw')||c.classList.contains('gantt'))return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${-y*3}deg) rotateY(${x*3}deg)`});c.addEventListener('mouseleave',()=>c.style.transform='');});
 /* extras */
 ScrollTrigger.create({start:0,end:'max',onUpdate:s=>{$('#sp').style.transform='scaleX('+s.progress+')';}});
-ScrollTrigger.create({trigger:'#decisioni',start:'top 70%',end:'bottom bottom',onToggle:s=>$('#dbar').classList.toggle('show',s.isActive)});
+new IntersectionObserver(es=>es.forEach(e=>$('#dbar').classList.toggle('show',e.isIntersecting)),{rootMargin:'0px 0px -35% 0px'}).observe($('#decisioni'));addEventListener('load',()=>ScrollTrigger.refresh());
 $$('[data-c]').forEach(e=>{const v=+e.dataset.c,d=+e.dataset.d,o={x:0};e.textContent=d?'0,00':'0';ScrollTrigger.create({trigger:e,start:'top 92%',once:true,onEnter:()=>gsap.to(o,{x:v,duration:1.6,ease:'power2.out',onUpdate:()=>{const p=o.x.toFixed(d).split('.');e.textContent=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,'.')+(d?','+p[1]:'');}})});});
 $$('.gr').forEach(r=>{const w=WP.find(x=>x[0]==r.dataset.w);const f=on=>{r.classList.toggle('hl',on);if(on)$('#wpi').innerHTML=`<b>${WN[w[0]]}</b>${w[1]}`;};r.onmouseenter=()=>f(1);r.onfocus=()=>f(1);r.onclick=()=>f(1);r.tabIndex=0;});
 /* active nav */
@@ -504,7 +504,7 @@ ids.forEach(id=>ScrollTrigger.create({trigger:id,start:'top 50%',end:'bottom 50%
  .gr .w{font-size:16px}.gr .gd{font-size:13.5px}
  #rkb{display:grid;gap:8px}#rkb button{width:100%;text-align:left;border-radius:12px;padding:13px 16px}
  .tabs{display:grid;grid-template-columns:1fr 1fr 1fr;border-radius:14px;padding:4px;width:100%}.tabs button{padding:11px 4px;font-size:13.5px;border-radius:10px;white-space:normal;text-align:center}
- .card,.stat{border-radius:16px}
+ .card{padding:24px 22px!important}.card,.stat{border-radius:16px}
 }
 </style>
 </body></html>
